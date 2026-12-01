@@ -99,7 +99,7 @@
 }
 @media (min-width: 701px) and (max-width: 860px) {
   /* uneven side-by-side layouts (text + image, sidebars) stack */
-  [style*="grid-template-columns"]:not([style*="repeat("]):not([style*="1fr) auto"]) {
+  [style*="grid-template-columns"]:not([style*="repeat("]):not([style*="1fr) auto"]):not([style*="1.4fr 1fr 1fr 1fr"]) {
     grid-template-columns: 1fr !important;
   }
   /* 4 column rows show 2 x 2, 5 and 6 column grids show 3; 2 and 3 column rows fit as designed */
@@ -224,7 +224,22 @@
   footer > div:first-child > div:first-child { grid-column: 1 / -1; }
   footer > div:first-child > div:first-child > div:last-child { max-width: none; }
   footer > div:first-child > div:last-child { grid-column: 1 / -1; }
-  footer > div:first-child > div:last-child > div:last-child { flex-direction: row !important; flex-wrap: wrap; gap: 10px 22px !important; }
+}
+
+/* Footer on phones: clear stacked structure */
+@media (max-width: 560px) {
+  footer { padding-top: 48px !important; padding-bottom: 28px !important; }
+  footer > div:first-child { gap: 36px 20px !important; }
+  /* brand block: logo, tagline and full-width email box, with a divider below */
+  footer > div:first-child > div:first-child { padding-bottom: 32px; border-bottom: 1px solid #E1E4E8; }
+  footer > div:first-child > div:first-child p { max-width: none !important; }
+  /* Support sits full width, listed in a column like Products and Company */
+  footer > div:first-child > div:last-child { padding-top: 32px; border-top: 1px solid #E1E4E8; }
+  footer > div:first-child > div:last-child > div:last-child { flex-direction: column !important; gap: 12px !important; }
+  footer > div:first-child a { font-size: 15px !important; }
+  /* bottom bar: links, then copyright, then tagline */
+  footer > div:last-child { margin-top: 36px !important; padding-top: 24px !important; gap: 10px !important; }
+  footer > div:last-child > div:first-child { gap: 24px !important; margin-bottom: 6px; }
 }
 
 @media (max-width: 760px) {
