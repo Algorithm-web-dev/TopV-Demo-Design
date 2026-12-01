@@ -3,7 +3,7 @@
   window.__tvSearch = true;
 
   var PAGES = [
-    { name: 'Vending Machines', sub: 'Snack, drink and combo machines', href: 'Vending Machines.dc.html' },
+    { name: 'Vending Machines', sub: 'Snack and can vending machines', href: 'Vending Machines.dc.html' },
     { name: 'Hot Beverage Solutions', sub: 'Bean to cup, fresh brew and instant', href: 'Hot Beverage Solutions.dc.html' },
     { name: 'Water Solutions', sub: 'Plumbed-in, under-counter and bottled', href: 'Water Solutions.dc.html' },
     { name: 'Payment Solutions', sub: 'Cashless, card and mobile payment', href: 'Payment Solutions.dc.html' },

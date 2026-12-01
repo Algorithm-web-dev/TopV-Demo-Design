@@ -311,12 +311,12 @@
 const PRODUCTS = [
  { name: 'Palma Hz70', category: 'Vending Machines', variant: 'default', image: 'assets/hz70-v4.png',
   tagline: 'Snack and Can Vending Machine',
-  description: 'A dual-temperature combo vending machine with full payment support, refrigeration and MDB compatibility, carrying 60 drink items and 120 snack items, 180 items in total.',
+  description: 'A dual-temperature snack and can vending machine with full payment support, refrigeration and MDB compatibility, carrying 60 drink items and 120 snack items, 180 items in total.',
   tags: ['Dual Temperature Zones', 'Refrigerated', 'MDB Compatible'],
   brochure: 'palma-hz70.pdf',
   specs: [{ label: 'Model', value: 'Hz70' }, { label: 'Capacity', value: '180 items total (60 drink items, 120 snack items)' }, { label: 'Payment', value: 'Notes, coins, cashless/Nayax' }, { label: 'Dimensions (WxDxH)', value: '723 x 840 x 1830mm' }, { label: 'Power Supply', value: '~220V-240V 50Hz' }, { label: 'Telemetry', value: 'Supported' }, { label: 'Refrigerant', value: 'R-134a' }, { label: 'Cooling', value: 'Dual Temperature, Lower trays 4°C to 10°C, upper trays 14°C to 25°C' }, { label: 'Shelving', value: '25° shelving for easy loading' }],
   details: [
-   'The Palma Hz70 is the standard machine in the Palma combo range, sized for smaller sites where a single unit needs to cover both snacks and cold drinks. Two independently controlled temperature zones run the lower trays at 4°C to 10°C for chilled cans and bottles, and the upper trays at 14°C to 25°C for confectionery and salty snacks.',
+   'The Palma Hz70 is the standard machine in the Palma snack and can range, sized for smaller sites where a single unit needs to cover both snacks and cold drinks. Two independently controlled temperature zones run the lower trays at 4°C to 10°C for chilled cans and bottles, and the upper trays at 14°C to 25°C for confectionery and salty snacks.',
    'The cabinet is fully foam insulated with a double glazed viewing window and LED internal lighting, which keeps running costs down while products stay clearly visible. Shelves are set at 25° so loading is quick and the product faces stay presented to the customer.',
    'Payment covers notes, coins and cashless through Nayax (debit/credit card facility) and telemetry is supported so stock and sales can be monitored remotely.',
   ] },
@@ -391,7 +391,7 @@ const PRODUCTS_COFFEE = [
   description: 'A high volume fresh bean brewer with up to 20 hot beverage options, a fresh milk fridge, a 2kg bean hopper and an independent water spout for tea and infusions.',
   tags: ['Fresh Bean Brewer', 'Up to 20 Beverages', 'High Volume Capacity'],
   brochure: 'azkoyen-vitro-s5-mia.pdf',
-  specs: [{ label: 'Model', value: 'Vitro S5 MIA' }, { label: 'Type', value: 'Fresh bean brewer' }, { label: 'Beverages', value: 'Up to 20 hot beverage options' }, { label: 'Selections', value: '12 or 20 selection touch panel' }, { label: 'Hoppers', value: '2kg bean hopper, 4 soluble hoppers, waste drawer' }, { label: 'Dimensions (WxDxH)', value: '710 x 590 x 775mm (includes fridge)' }, { label: 'Payment', value: 'Cashless/Nayax' }, { label: 'Telemetry', value: 'Yes' }, { label: 'Power Supply', value: '220-240V 50Hz' }, { label: 'Water', value: 'Independent water spout for tea and infusions' }],
+  specs: [{ label: 'Model', value: 'Vitro S5 MIA' }, { label: 'Type', value: 'Fresh bean brewer' }, { label: 'Beverages', value: 'Up to 20 hot beverage options' }, { label: 'Selections', value: '12 or 20 selection touch panel' }, { label: 'Hoppers', value: '2kg bean hopper, 4 soluble hoppers, waste drawer' }, { label: 'Dimensions (WxDxH)', value: '710 x 590 x 775mm (includes fridge)' }, { label: 'Telemetry', value: 'Yes' }, { label: 'Power Supply', value: '220-240V 50Hz' }, { label: 'Water', value: 'Independent water spout for tea and infusions' }],
   details: [
    'The Vitro S5 MIA is the high volume machine in the Vitro range, offering up to 20 hot beverage options from a 12 or 20 selection touch panel, with a fresh milk fridge included.',
    'High autonomy comes from a 2kg bean hopper, four hoppers for chocolate and other soluble ingredients, and a waste drawer, so the machine runs longer between refills. An independent water spout handles tea and other infusions without carrying coffee flavour across.',
@@ -443,7 +443,7 @@ const PRODUCTS_COFFEE = [
   description: 'Adds fresh tea leaf to the ZEN range, beans, tea leaf, coffee, milk powder and hot chocolate in door hoppers, powder milk, auto cup dispenser and an optional stand. Easy cleaning, filling and maintenance.',
   tags: ['Fresh Bean & Tea Leaf', 'Fully Automatic', 'Vending Sugar in Door'],
   brochure: 'zen-dfb.pdf',
-  specs: [{ label: 'Model', value: 'ZEN DFB' }, { label: 'Type', value: 'Fresh bean and fresh tea leaf, fully automatic' }, { label: 'Milk', value: 'Powder milk' }, { label: 'Dispensing', value: 'Auto cup dispenser' }, { label: 'Dimensions (machine)', value: '480 x 590 x 842mm' }, { label: 'Dimensions (stand)', value: '480 x 590 x 842mm' }, { label: 'Payment', value: 'Cashless/Nayax' }, { label: 'Telemetry', value: 'Yes' }, { label: 'Power Supply', value: '220-240V 50Hz' }],
+  specs: [{ label: 'Model', value: 'ZEN DFB' }, { label: 'Type', value: 'Fresh bean and fresh tea leaf, fully automatic' }, { label: 'Milk', value: 'Powder milk' }, { label: 'Dispensing', value: 'Auto cup dispenser' }, { label: 'Dimensions (machine)', value: '480 x 590 x 842mm' }, { label: 'Dimensions (stand)', value: '480 x 590 x 842mm' }, { label: 'Telemetry', value: 'Yes' }, { label: 'Power Supply', value: '220-240V 50Hz' }],
   details: [
    'The ZEN DFB adds fresh tea leaf to the ZEN platform, so the same compact cabinet serves both fresh bean coffee and freshly brewed leaf tea.',
    'It is fully automatic with an auto cup dispenser, powder milk and vending sugar in the door, and an optional stand is available. The brochure notes it is productive for operators, with easy cleaning and filling.',
@@ -840,7 +840,7 @@ componentDidMount() {
   }));
 
   const BLURBS = {
-   'Vending Machines': 'Snack, drink and combo machines with dual temperature zones, refrigeration and capacities from 180 to 312 items.',
+   'Vending Machines': 'Snack and can vending machines with dual temperature zones, refrigeration and capacities from 180 to 280 items.',
    'Hot Beverage Solutions': 'Bean-to-cup, fresh brew and instant machines with fresh milk, touchscreen selection and fully customisable drinks.',
    'Water Solutions': 'Plumbed-in and under-counter coolers serving cold, ambient and sparkling water with UVC purification and filtration.',
    'Payment Solutions': 'Cashless, card and mobile payment systems with real-time reporting that retrofit to your existing machines.',
@@ -869,7 +869,7 @@ componentDidMount() {
     { q: 'What happens if someone places their hand inside the shredder opening?', a: "Safety is built into the design. The shredding process will not start while the safety flap is open. In addition, the shredding blades are positioned beyond the reach of an operator's arm, providing an added layer of protection." },
    ],
    'Vending Machines': [
-    { q: 'Which vending machines do you offer?', a: 'There are three machines in the range. The Palma Hz70 is the standard combo for offices and smaller sites. The Palma Hz87 is the high capacity combo for busier sites. The Palma Hz87 Premium adds a selective belt for sandwiches and wraps.' },
+    { q: 'Which vending machines do you offer?', a: 'There are three machines in the range. The Palma Hz70 is the standard snack and can machine for offices and smaller sites. The Palma Hz87 is the high capacity snack and can machine for busier sites. The Palma Hz87 Premium adds a selective belt for sandwiches and wraps.' },
     { q: 'How many products can each machine hold?', a: 'The Palma Hz70 carries 180 items (60 drinks, 120 snacks). The Hz87 carries 280 (120 drinks, 160 snacks). The Hz87 Premium carries 220, made up of 40 drinks, 160 snacks and 20 sandwiches or wraps.' },
     { q: 'Can one machine hold both cold drinks and snacks?', a: 'Yes. Every machine in the range runs two independently controlled temperature zones: lower trays at 4°C to 10°C for chilled cans and bottles, upper trays at 14°C to 25°C for confectionery and snacks.' },
     { q: 'Which payment methods are supported?', a: 'The Palma Hz70, Hz87 and Hz87 Premium take notes, coins and cashless payment through Nayax, and a debit, credit and virtual card facility can be added.' },
@@ -880,12 +880,11 @@ componentDidMount() {
    ],
    'Hot Beverage Solutions': [
     { q: 'Which hot beverage machines do you offer?', a: 'There are eight machines in the range. The Azkoyen Novara DFB is a free standing double fresh brew machine for coffee and tea. The Azkoyen Zen DFB is a compact, fully automatic fresh bean machine. The Azkoyen Vitro X1 MIA is a fresh bean brewer with a fresh milk fridge. The Saeco Magic is the most compact fresh bean machine with a fresh milk fridge. The Gaggia Milano La Brillante is bean to cup with two instant hoppers and a fresh milk fridge. The Jetinno JL33 has dual grinders and a fresh milk fridge. The Jofemar Orion G23 is a fresh bean brewer with an aluminium boiler. The Ascaso + Grinder is a multi-group barista machine for a trained operator.' },
-    { q: 'What products can be dispensed? Instant coffee, bean to cup or barista?', a: 'Instant coffee, bean to cup or barista.' },
+    { q: 'What products can be dispensed?', a: 'Instant coffee, bean to cup or barista.' },
     { q: 'Which hot beverage machine is suitable for a high capacity site?', a: 'The free standing Azkoyen Novara DFB or Zen DFB is built for continuous use, with an auto cup dispenser.' },
     { q: 'Fresh milk or powder milk?', a: 'The Azkoyen Vitro X1 MIA has a fresh milk fridge, the Jetinno JL33 froths fresh milk with dual boilers and pumps, the Gaggia Milano La Brillante uses Prime Milk automatic froth, and the Saeco Magic offers one touch high speed milk. The Azkoyen Zen DFB uses powder milk.' },
     { q: 'Do any hot beverage machines serve freshly brewed tea?', a: 'Yes. The Azkoyen Novara DFB and Zen DFB offer double fresh brew for coffee and fresh leaf tea.' },
     { q: 'How many drinks can staff choose from?', a: 'It depends on the model: over 15 beverages on the Jetinno JL33, a 12 selection touch panel on the Azkoyen Vitro X1 MIA, and a 7 inch touchscreen menu on the Gaggia Milano La Brillante. Drink menus, strengths and volumes are configured at installation.' },
-    { q: 'Which payment methods are supported?', a: 'Cashless payment through Nayax across the range, with telemetry supported so usage and faults can be monitored remotely.' },
     { q: 'Do the machines waste disposable cups?', a: 'The Azkoyen Novara DFB has a cup detector, so it will not dispense a cup when the user brings their own. The Azkoyen Novara DFB and Azkoyen Zen DFB both include an auto cup dispenser.' },
     { q: 'Do you supply the coffee?', a: 'Yes. Instant, filter and whole bean, plus tea, hot chocolate, milk and sundries, on a standing order or on demand.' },
    ],
