@@ -22,7 +22,6 @@
     ['Palma Hz70', 'Vending Machines', 'Snack and can vending machine'],
     ['Palma Hz87', 'Vending Machines', 'Snack and can vending machine'],
     ['Palma Hz87 Premium', 'Vending Machines', 'Snack and can vending machine'],
-    ['Vision Esplus Bluetec', 'Vending Machines', 'Multi-product dispensing machine'],
     ['Jofemar Orion G23', 'Hot Beverage Solutions', 'Fresh bean brewer'],
     ['Jetinno JL33', 'Hot Beverage Solutions', 'Dual grinders, 10.1 inch touchscreen'],
     ['Gaggia Milano La Brillante', 'Hot Beverage Solutions', 'Bean to cup plus two instants'],
