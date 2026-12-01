@@ -177,7 +177,7 @@
      <div style="font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#C8102E;font-weight:600;margin-bottom:18px;">Who we are</div>
      <h2 style="font-family:'Inter',sans-serif;font-weight:700;font-size:40px;line-height:1.1;letter-spacing:-0.03em;margin:0 0 20px;">Supplying South African workplaces since 1991.</h2>
      <p style="font-family:'Inter',sans-serif;font-size:17px;line-height:1.7;color:#45443F;margin:0 0 20px;">Top Vending supplies, installs and services vending machines, hot beverage equipment, water coolers and recycling stations for offices, factories, educational spaces, warehouses and hospitals across the country.</p>
-     <p style="font-family:'Inter',sans-serif;font-size:17px;line-height:1.7;color:#45443F;margin:0 0 32px;">We partner with leading international manufacturers and back every machine with our own installation, service and consumables teams, working out of three national hubs.</p>
+     <p style="font-family:'Inter',sans-serif;font-size:17px;line-height:1.7;color:#45443F;margin:0 0 32px;">We partner with leading international manufacturers, supported by our own dedicated installation, service and consumables teams operating across three national hubs.</p>
      <a href="About.dc.html" style="display:inline-block;border:1.5px solid #1C1C1A;color:#1C1C1A;padding:15px 32px;border-radius:999px;font-size:15px;font-weight:600;" style-hover="background:#1C1C1A;color:#FAFBFC;">More About Us</a>
     </div>
    </div>
@@ -343,19 +343,19 @@
 const PRODUCTS = [
  { name: 'Palma Hz70', category: 'Vending Machines', variant: 'default', image: 'assets/hz70-v4.png',
   tagline: 'Snack and Can Vending Machine',
-  description: 'A dual-temperature combo vending machine with full payment support, refrigeration and MDB compatibility, carrying 60 drink items and 120 snack items, 180 items in total.',
+  description: 'A dual-temperature snack and can vending machine with full payment support, refrigeration and MDB compatibility, carrying 60 drink items and 120 snack items, 180 items in total.',
   tags: ['Dual Temperature Zones', 'Refrigerated', 'MDB Compatible'],
-  specs: [{ label: 'Capacity', value: '180 items total' }, { label: 'Payment', value: 'Full Payment Support' }, { label: 'Dimensions (WxDxH)', value: '723 x 840 x 1830mm' }] },
+  specs: [{ label: 'Capacity', value: '180 items total (60 drink items, 120 snack items)' }, { label: 'Payment', value: 'Full Payment Support' }, { label: 'Dimensions (WxDxH)', value: '723 x 840 x 1830mm' }] },
  { name: 'Palma Hz87', category: 'Vending Machines', variant: 'accent', image: 'assets/hz87-cropped.png',
   tagline: 'Snack and Can Vending Machine',
-  description: 'A higher-capacity combo vending machine with dual temperature zones, full payment support, refrigeration and MDB compatibility, 120 drink items and 160 snack items, 280 items in total.',
+  description: 'A higher-capacity snack and can vending machine with dual temperature zones, full payment support, refrigeration and MDB compatibility, 120 drink items and 160 snack items, 280 items in total.',
   tags: ['Dual Temperature Zones', 'Refrigerated', 'MDB Compatible'],
-  specs: [{ label: 'Capacity', value: '280 items total' }, { label: 'Payment', value: 'Full Payment Support' }, { label: 'Dimensions (WxDxH)', value: '888 x 840 x 1830mm' }] },
+  specs: [{ label: 'Capacity', value: '280 items total (120 drink items, 160 snack items)' }, { label: 'Payment', value: 'Full Payment Support' }, { label: 'Dimensions (WxDxH)', value: '888 x 840 x 1830mm' }] },
  { name: 'Palma Hz87 Premium', category: 'Vending Machines', variant: 'default',
   tagline: 'Snack and Can Vending Machine',
   description: 'A snack and can vending machine with a selective belt system for sandwiches and wraps, refrigeration and full payment support, 40 drink items, 160 snack items and 20 sandwiches/wraps, 220 items in total.',
   tags: ['Selective Belt System', 'Sandwiches and Wraps', 'Refrigerated'],
-  specs: [{ label: 'Capacity', value: '220 items total' }, { label: 'Payment', value: 'Full Payment Support' }, { label: 'Dimensions (WxDxH)', value: '888 x 840 x 1830mm' }] },
+  specs: [{ label: 'Capacity', value: '220 items total (40 drink items, 160 snack items, 20 sandwiches/wraps)' }, { label: 'Payment', value: 'Full Payment Support' }, { label: 'Dimensions (WxDxH)', value: '888 x 840 x 1830mm' }] },
 ];
 
 const PRODUCTS_COFFEE = [
@@ -457,14 +457,16 @@ const PRODUCTS_RECYCLING = [
   tagline: 'Automatic shredding machine for disposable plastic and paper cups',
   description: 'Shreds disposable paper cups automatically on deposit, reducing waste volume by up to 7x. Waste is collected in the container below, with an integrated sanitising system, an incentive reward system and a tablet touchscreen.',
   tags: ['Up to 7x Volume Reduction', 'Automated Operation', 'Incentive Reward System'],
-  brochure: 'recycling-options.pdf',
-  specs: [{ label: 'Waste Type', value: 'Disposable Plastic & Paper Cups' }, { label: 'Telemetry', value: 'Included' }, { label: 'Interface', value: 'Tablet Touchscreen' }] },
+  brochure: 'tritech-shredder.pdf',
+  specs: [{ label: 'Waste Type', value: 'Disposable Plastic or Paper Cups' }, { label: 'Telemetry', value: 'Included' }, { label: 'Dimensions (WxDxH)', value: '400 x 550 x 1830mm' }, { label: 'Interface', value: 'Tablet Touchscreen' }],
+  details: ['Suited to canteens, staff areas and any site working to cut waste volumes. We advise on placement, collection frequency and how the unit fits your existing waste process.', 'Installation, servicing and repairs are carried out by our own teams.'] },
  { name: 'Tritech Compactor', category: 'Recycling', variant: 'accent', image: 'assets/tritech-compactor-v5.png',
   tagline: 'Automatic compacting machine for plastic bottles and cans',
   description: 'Compacts PET plastic bottles of different sizes or beverage cans automatically on deposit. Waste is collected in the container below, with telemetry included, an incentive reward system for staff and a tablet touchscreen.',
   tags: ['Capacity: 350 Bottles/Cans', 'Automated Operation', 'Incentive Reward System'],
-  brochure: 'recycling-options.pdf',
-  specs: [{ label: 'Waste Type', value: 'PET Plastic Bottles & Beverage Cans' }, { label: 'Capacity', value: '350 PET bottles/cans' }, { label: 'Telemetry', value: 'Included' }, { label: 'Interface', value: 'Tablet Touchscreen' }] },
+  brochure: 'tritech-compactor.pdf',
+  specs: [{ label: 'Waste Type', value: 'PET Plastic Bottles & Beverage Cans' }, { label: 'Dimensions (WxDxH)', value: '400 x 550 x 1830mm' }, { label: 'Telemetry', value: 'Included' }, { label: 'Interface', value: 'Tablet Touchscreen' }],
+  details: ['Suited to canteens, staff areas and any site working to cut waste volumes. We advise on placement, collection frequency and how the unit fits your existing waste process.'] },
 ];
 PRODUCTS.push(...PRODUCTS_RECYCLING);
 
@@ -688,7 +690,7 @@ class Component extends DCLogic {
   }));
 
   const BLURBS = {
-   'Vending Machines': 'Snack, drink and combo machines with dual-temperature zones, refrigeration and capacities from 160 to 312 items.',
+   'Vending Machines': 'Snack and can vending machines with dual-temperature zones, refrigeration and capacities from 180 to 280 items.',
    'Hot Beverage Solutions': 'Bean-to-cup, fresh brew and instant machines with fresh milk, touchscreen selection and fully customisable drinks.',
    'Water Solutions': 'Plumbed-in and under-counter coolers serving cold, ambient and sparkling water with UVC purification and filtration.',
    'Payment Solutions': 'Cashless, card and mobile payment systems with real-time reporting that retrofit to your existing machines.',
@@ -714,7 +716,7 @@ class Component extends DCLogic {
    whatWeDo: [
     { number: '01', title: 'Supply', body: '', bullets: ['Snack & Can Vending', 'Hot Beverage Solutions', 'Water Solutions', 'Recycling Solutions', 'Payment Solutions'], href: 'Products.dc.html' },
     { number: '02', title: 'Rental Or Purchase', body: 'Fully maintained rental agreements with consumables supply available on request.', bullets: [], href: 'Rentals.dc.html' },
-    { number: '03', title: 'Service - No Third Parties Involved', body: '', bullets: ['Installation', 'In-House Training', 'In-house technical support'], href: 'Contact.dc.html#type=service' },
+    { number: '03', title: 'Service', body: '', bullets: ['Installation', 'In-House Training', 'In-house technical support'], href: 'Contact.dc.html#type=service' },
     { number: '04', title: 'Ingredients & Consumables', body: 'Coffee, tea, sugar, cups and cleaning consumables delivered to site.', bullets: [], href: 'Consumables.dc.html' },
    ].map(w => ({ ...w, hasBody: !!w.body })),
    marqueeCustomers: (() => {
@@ -824,6 +826,7 @@ class Component extends DCLogic {
     { name: 'Coges', logo: 'assets/clients/norm-client6.png' },
     { name: 'Jofemar', logo: 'assets/clients/norm-client7.png' },
     { name: 'Nayax', logo: 'assets/clients/norm-client8.png' },
+    { name: 'Jetinno', logo: 'assets/clients/norm-client9.png' },
    ].map(c => ({ ...c, imgRef: (el) => { if (el) el.src = c.logo; } })),
    marqueeClients: [
     { name: 'Evoca Group', logo: 'assets/clients/norm-client1.png' },
@@ -834,6 +837,7 @@ class Component extends DCLogic {
     { name: 'Coges', logo: 'assets/clients/norm-client6.png' },
     { name: 'Jofemar', logo: 'assets/clients/norm-client7.png' },
     { name: 'Nayax', logo: 'assets/clients/norm-client8.png' },
+    { name: 'Jetinno', logo: 'assets/clients/norm-client9.png' },
     { name: 'Evoca Group', logo: 'assets/clients/norm-client1.png' },
     { name: 'Vendon', logo: 'assets/clients/norm-client2.png' },
     { name: 'Ascaso', logo: 'assets/clients/norm-client3.png' },
@@ -842,6 +846,7 @@ class Component extends DCLogic {
     { name: 'Coges', logo: 'assets/clients/norm-client6.png' },
     { name: 'Jofemar', logo: 'assets/clients/norm-client7.png' },
     { name: 'Nayax', logo: 'assets/clients/norm-client8.png' },
+    { name: 'Jetinno', logo: 'assets/clients/norm-client9.png' },
    ].map(c => ({ ...c, imgRef: (el) => { if (el) el.src = c.logo; } })),
    rentalTags: [
     'Maintenance Included',

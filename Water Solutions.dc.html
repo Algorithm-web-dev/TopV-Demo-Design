@@ -367,19 +367,19 @@
 const PRODUCTS = [
  { name: 'Palma Hz70', category: 'Vending Machines', variant: 'default', image: 'assets/hz70-v4.png',
   tagline: 'Snack and Can Vending Machine',
-  description: 'A dual-temperature combo vending machine with full payment support, refrigeration and MDB compatibility, carrying 60 drink items and 120 snack items, 180 items in total.',
+  description: 'A dual-temperature snack and can vending machine with full payment support, refrigeration and MDB compatibility, carrying 60 drink items and 120 snack items, 180 items in total.',
   tags: ['Dual Temperature Zones', 'Refrigerated', 'MDB Compatible'],
-  specs: [{ label: 'Capacity', value: '180 items total' }, { label: 'Payment', value: 'Full Payment Support' }, { label: 'Dimensions (WxDxH)', value: '723 x 840 x 1830mm' }] },
+  specs: [{ label: 'Capacity', value: '180 items total (60 drink items, 120 snack items)' }, { label: 'Payment', value: 'Full Payment Support' }, { label: 'Dimensions (WxDxH)', value: '723 x 840 x 1830mm' }] },
  { name: 'Palma Hz87', category: 'Vending Machines', variant: 'accent', image: 'assets/hz87-v2.png',
   tagline: 'Snack and Can Vending Machine',
-  description: 'A higher-capacity combo vending machine with dual temperature zones, full payment support, refrigeration and MDB compatibility, 120 drink items and 160 snack items, 280 items in total.',
+  description: 'A higher-capacity snack and can vending machine with dual temperature zones, full payment support, refrigeration and MDB compatibility, 120 drink items and 160 snack items, 280 items in total.',
   tags: ['Dual Temperature Zones', 'Refrigerated', 'MDB Compatible'],
-  specs: [{ label: 'Capacity', value: '280 items total' }, { label: 'Payment', value: 'Full Payment Support' }, { label: 'Dimensions (WxDxH)', value: '888 x 840 x 1830mm' }] },
+  specs: [{ label: 'Capacity', value: '280 items total (120 drink items, 160 snack items)' }, { label: 'Payment', value: 'Full Payment Support' }, { label: 'Dimensions (WxDxH)', value: '888 x 840 x 1830mm' }] },
  { name: 'Palma Hz87 Premium', image: 'assets/hz87-premium-v2.png', category: 'Vending Machines', variant: 'default',
   tagline: 'Snack and Can Vending Machine',
   description: 'A snack and can vending machine with a selective belt system for sandwiches and wraps, refrigeration and full payment support, 40 drink items, 160 snack items and 20 sandwiches/wraps, 220 items in total.',
   tags: ['Selective Belt System', 'Sandwiches and Wraps', 'Refrigerated'],
-  specs: [{ label: 'Capacity', value: '220 items total' }, { label: 'Payment', value: 'Full Payment Support' }, { label: 'Dimensions (WxDxH)', value: '888 x 840 x 1830mm' }] },
+  specs: [{ label: 'Capacity', value: '220 items total (40 drink items, 160 snack items, 20 sandwiches/wraps)' }, { label: 'Payment', value: 'Full Payment Support' }, { label: 'Dimensions (WxDxH)', value: '888 x 840 x 1830mm' }] },
 ];
 
 const PRODUCTS_COFFEE = [
@@ -447,9 +447,9 @@ const PRODUCTS_WATER = [
   description: 'Offers 2 water options, cold and sparkling, with portion control and Firewall UVC Purification, removing up to 99.999% of bacteria, viruses and cysts. Ice cold water via Ice Bath cooling, high performance filtration and BioCote protection. Plumbed in solution.',
   tags: ['Cold & Sparkling', 'Firewall UVC Purification', 'Portion Control'],
   brochure: 'kastella-bar-classe.pdf',
-  specs: [{ label: 'Model', value: 'Bar Classe' }, { label: 'Dimensions (WxDxH)', value: '400 x 590 x 607mm (incl. wheels)' }, { label: 'Water Options', value: 'Cold, sparkling' }, { label: 'Dispensing', value: 'Up to 160L/hr' }, { label: 'Installation', value: 'Countertop' }, { label: 'Dispense Area Height', value: '220 to 320mm (adjustable)' }, { label: 'Filtration', value: 'High performance filter + Firewall UV' }, { label: 'Purification', value: 'Firewall' }, { label: 'Power Supply', value: '230V 50Hz' }],
+  specs: [{ label: 'Model', value: 'Bar Classe' }, { label: 'Dimensions (WxDxH)', value: '400 x 590 x 607mm (incl. wheels)' }, { label: 'Water Options', value: 'Cold, sparkling' }, { label: 'Dispensing', value: 'Up to 160L/hr' }, { label: 'Installation', value: 'Countertop' }, { label: 'Dispense Area Height', value: '220 to 320mm (adjustable)' }, { label: 'Filtration', value: 'High performance filtration' }, { label: 'Purification', value: 'Firewall UVC' }, { label: 'Power Supply', value: '230V 50Hz' }],
   details: [
-   'A premium, high-performance countertop water dispenser designed for busy hospitality environments. The P2 Firewall Bar Classe delivers chilled, purified still and sparkling water, using ice-bath cooling technology to maintain consistently cold temperatures. It also features integrated Firewall UVC purification, providing an additional layer of water hygiene right up to the point of dispense. The Classe is HACCP certified.',
+   'A premium, high-performance countertop water dispenser designed for busy hospitality environments. The P2 Firewall Bar Classe delivers cold, purified still and sparkling water, using ice-bath cooling technology to maintain consistently cold temperatures. It also features integrated Firewall UVC purification, providing an additional layer of water hygiene right up to the point of dispense. The Classe is HACCP certified.',
   ] },
  { name: 'P1 Bar Series E', image: 'assets/purezza/p1-bar-e.png', category: 'Water Solutions', variant: 'accent',
   tagline: 'Stylish, Efficient & High Flow solution',
@@ -475,13 +475,14 @@ const PRODUCTS_WATER = [
   specs: [{ label: 'Model', value: 'Campione' }, { label: 'Dimensions (WxDxH)', value: 'Tower: 197 x 94 x 475mm\nFrizzante 80 Box: 320 x 472 x 476mm' }, { label: 'Water Options', value: '2 way: Cold, sparkling\n3 way: Cold, ambient, sparkling' }, { label: 'Dispensing', value: 'Up to 80L/hr (via Frizzante 80 Box)' }, { label: 'Installation', value: 'Tower, requires under-counter Frizzante 80 Box' }, { label: 'Dispense Area Height', value: '313mm' }, { label: 'Filtration', value: 'High performance filter + optional UVC' }, { label: 'Cooling', value: 'Ice bank technology' }, { label: 'Power Supply', value: '220-240V 50Hz' }],
   details: [
    'A premium, countertop dispensing tower designed for restaurants, bars and hospitality venues where space is limited. The Campione Tower connects to an under-counter Frizzante 80 box to dispense freshly filtered still and sparkling water. Available in two- and three-tap configurations, it combines a stylish presentation with practical, high-volume dispensing.',
+   'Optional inline UVC purification system eliminates up to 99.9999% of waterborne bacteria and viruses.',
   ] },
  { name: 'Waterlogic 7 Firewall', category: 'Water Solutions', variant: 'accent', image: 'assets/waterlogic-7-v3.png',
   tagline: 'Up to 4 or 5 types of water from one unit',
   description: 'Dispenses ice-cold, ambient, sparkling, hot and extra-hot water, with Firewall UVC purification, high performance filtration and a 5 inch LED full colour display.',
   tags: ['Up to 4 or 5 Water Options', 'Firewall UVC Purification', 'Up to 50 users'],
   brochure: 'wl7.pdf',
-  specs: [{ label: 'Model', value: 'WL7 Firewall' }, { label: 'Water Options', value: 'Cold, ambient, sparkling, hot, extra-hot' }, { label: 'Cooling Capacity', value: 'Up to 17L/hr' }, { label: 'Hot Water Storage', value: '1.5L' }, { label: 'Filtration', value: 'Carbon filter and UVC' }, { label: 'Dimensions (WxDxH)', value: 'Free standing: 400 x 520 x 1270mm\nTabletop: 400 x 520 x 427mm' }, { label: 'Dispense Area Height', value: '265mm' }, { label: 'Power Supply', value: '220-240V 50Hz' }, { label: 'Refrigerant', value: 'R600A' }, { label: 'Features', value: 'Sleep mode, leak prevention, bottle saver counter' }],
+  specs: [{ label: 'Model', value: 'WL7 Firewall' }, { label: 'Water Options', value: 'Cold, ambient, sparkling, hot, extra-hot' }, { label: 'Cooling Capacity', value: 'Up to 17L/hr' }, { label: 'Hot Water Storage', value: '1.5L' }, { label: 'Filtration', value: 'Carbon filter and UVC' }, { label: 'Dimensions (WxDxH)', value: 'Free standing: 400 x 520 x 1270mm\nTabletop: 400 x 520 x 427mm' }, { label: 'Dispense Area Height', value: '265mm' }, { label: 'Power Supply', value: '220-240V 50Hz' }, { label: 'Refrigerant', value: 'R600A' }, { label: 'Features', value: 'Bottle saver counter' }],
   details: [
    'The Waterlogic 7 is the most complete unit in the range, dispensing up to five types of water from one tap: cold, ambient, sparkling, hot and extra-hot. Selections are made on a 5 inch LED full colour display.',
    'Patented Firewall UV technology purifies the water up to 99.9999%, 100% of the time, reducing the risk of bacteria, viruses and cysts. High performance filtration is certified by IAPMO R&T and carries the Water Quality Platinum Seal, and a silver ion additive reduces odours and the potential for cross contamination.',
@@ -492,11 +493,11 @@ const PRODUCTS_WATER = [
   description: 'Firewall UVC purification with high performance filtration and BioCote antimicrobial protection, serving up to 30 users from a free standing or table top cabinet. Available as a free standing unit or a countertop version.',
   tags: ['Firewall UVC Purification', 'BioCote Protection', 'Up to 30 Users'],
   brochure: 'wl2.pdf',
-  specs: [{ label: 'Model', value: 'WL2 Firewall' }, { label: 'Water Options', value: 'Cold and ambient' }, { label: 'Cold Tank', value: '4L free standing, 2L table top' }, { label: 'Cold Temperature', value: '8-12°C' }, { label: 'Number of Users', value: 'Up to 30' }, { label: 'Filtration', value: 'Dependent on SKU' }, { label: 'Dimensions (WxDxH)', value: 'Free standing: 349 x 363 x 1024mm\nTabletop: 349 x 363 x 453mm' }, { label: 'Dispense Area Height', value: '230mm' }, { label: 'Power Supply', value: '220-240V 50Hz' }, { label: 'Refrigerant', value: 'R600A' }],
+  specs: [{ label: 'Model', value: 'WL2 Firewall' }, { label: 'Water Options', value: 'Cold and ambient' }, { label: 'Cold Tank', value: '4L free standing, 2L table top' }, { label: 'Cold Temperature', value: '8-12°C' }, { label: 'Number of Users', value: 'Up to 30' }, { label: 'Dimensions (WxDxH)', value: 'Free standing: 349 x 363 x 1024mm\nTabletop: 349 x 363 x 453mm' }, { label: 'Dispense Area Height', value: '230mm' }, { label: 'Power Supply', value: '220-240V 50Hz' }, { label: 'Refrigerant', value: 'R600A' }],
   details: [
    'Shown with its countertop version: the same water options and purification in a compact unit that sits on a counter or worktop, for kitchens and break areas where floor space is limited.',
    'The Waterlogic 2 serves cold and ambient water on tap for up to 30 users, available as a free standing or table top unit depending on the space.',
-   'Patented Firewall UV technology purifies the water up to 99.9999%, 100% of the time, reducing the risk of bacteria, viruses and cysts. High performance filtration is certified to stringent standards by IAPMO R&T and carries the Water Quality Platinum Seal.',
+   'Patented Firewall UV technology purifies the water up to 99.9999%, 100% of the time, reducing the risk of bacteria, viruses and cysts.  It also has high performance filtration.',
    'BioCote antimicrobial protection adds a silver ion additive that reduces unpleasant odours, surface degradation and the potential for cross contamination.',
   ] },
  { name: 'Waterlogic 100', image: 'assets/waterlogic-100-v3.png', category: 'Water Solutions', variant: 'accent',
@@ -524,13 +525,13 @@ const PRODUCTS_WATER = [
   ] },
  { name: 'Legend Classic Black', image: 'assets/legend-classic-v4.png', category: 'Water Solutions', variant: 'accent',
   tagline: 'Cold, ambient and hot water on tap',
-  description: 'A compressor driven, manually refilled dispenser serving cold, ambient and hot water, with a carbon filter, a 19L filtering bottle and a removable silver drip tray.',
+  description: 'A compressor driven, manually refilled dispenser serving cold, ambient and hot water, with a carbon filter, a 20L filtering bottle and a removable silver drip tray.',
   tags: ['Manual Water Refill', 'Cold, Ambient & Hot', 'Includes Filter Bottle'],
   brochure: 'classic-legend.pdf',
-  specs: [{ label: 'Model', value: 'LEGEND CLASSIC' }, { label: 'Water Options', value: 'Cold, ambient and hot' }, { label: 'Cold Tank', value: '4L' }, { label: 'Hot Tank', value: '1.2L' }, { label: 'Filtering Bottle', value: '19L' }, { label: 'Refill', value: 'Manual' }, { label: 'Filtration', value: 'Carbon filter' }, { label: 'Dimensions (WxDxH)', value: '325 x 305 x 1040mm' }, { label: 'Power Supply', value: '220-240V 50Hz' }, { label: 'Refrigerant', value: 'R134A' }],
+  specs: [{ label: 'Model', value: 'LEGEND CLASSIC' }, { label: 'Water Options', value: 'Cold, ambient and hot' }, { label: 'Cold Tank', value: '4L' }, { label: 'Hot Tank', value: '1.2L' }, { label: 'Filtering Bottle', value: '20L' }, { label: 'Refill', value: 'Manual' }, { label: 'Filtration', value: 'Carbon filter' }, { label: 'Dimensions (WxDxH)', value: '325 x 305 x 1040mm' }, { label: 'Power Supply', value: '220-240V 50Hz' }, { label: 'Refrigerant', value: 'R134A' }],
   details: [
    'The Legend Classic Black is a manually refilled dispenser, so it needs no plumbing and can be placed anywhere there is a power point. It serves cold, ambient and hot water on tap.',
-   'The unit is compressor driven with a 4L cold water tank and a 1.2L hot tank, and includes a 19L filtering bottle with a carbon filter. The silver drip tray is removable for cleaning.',
+   'The unit is compressor driven with a 4L cold water tank and a 1.2L hot tank, and includes a 20L filtering bottle with a carbon filter. The silver drip tray is removable for cleaning.',
    'It runs on a 220V to 240V 50Hz supply, using R134A refrigerant.',
   ] },
  { name: 'Murano Tower', image: 'assets/murano-tower-box.png', category: 'Water Solutions', variant: 'accent',
@@ -563,7 +564,7 @@ const PRODUCTS_WATER = [
   description: 'A black counter tower with three dispensing points and intuitive medallion taps. It serves cold, ambient and sparkling water. Supplied with the Frizzante 80 Box under-counter unit where ventilation is essential.',
   tags: ['3 Dispensing Points', 'Black', 'Includes Frizzante 80 Box'],
   brochure: 'purezza-t-bar.pdf',
-  specs: [{ label: 'Model', value: 'T-Bar Tower' }, { label: 'Dimensions (WxDxH)', value: 'Tower: 311 x 207 x 511mm\nFrizzante 80 Box: 320 x 472 x 476mm' }, { label: 'Water Options', value: 'Cold, ambient, sparkling' }, { label: 'Dispensing', value: 'Up to 80L/hr (via Frizzante 80 Box)' }, { label: 'Installation', value: 'Tower, requires under-counter Frizzante 80 Box' }, { label: 'Dispense Area Height', value: '300mm, bottles up to 300mm' }, { label: 'Filtration', value: 'High performance filter + optional UVC' }, { label: 'Weight', value: '6kg' }, { label: 'Inlet Pipe Connection', value: '5 x 8mm' }, { label: 'Purification', value: 'Inline UVC, optional' }, { label: 'Refrigerant', value: 'R290 (with Frizzante Box)' }],
+  specs: [{ label: 'Model', value: 'T-Bar Tower' }, { label: 'Dimensions (WxDxH)', value: 'Tower: 311 x 207 x 511mm\nFrizzante 80 Box: 320 x 472 x 476mm' }, { label: 'Water Options', value: 'Cold, ambient, sparkling' }, { label: 'Dispensing', value: 'Up to 80L/hr (via Frizzante 80 Box)' }, { label: 'Installation', value: 'Tower, requires under-counter Frizzante 80 Box' }, { label: 'Dispense Area Height', value: '300mm, bottles up to 300mm' }, { label: 'Filtration', value: 'High performance filter + optional UVC' }, { label: 'Purification', value: 'Inline UVC, optional' }],
   details: [
    'A stylish, space-saving dispensing tower designed for seamless integration into hospitality counters. Connected to an under-counter Frizzante system, the T-Bar provides cold, ambient and sparkling water through mechanical taps. Available in black in three-tap configurations.',
    'When combined with the Frizzante Box it serves chilled, ambient and sparkling water through mechanical taps. Ice Bath cooling delivers high volumes of ice-cold water.',
@@ -571,13 +572,13 @@ const PRODUCTS_WATER = [
   ] },
  { name: 'Petalosa Bottles', hideFaqs: true, hideOverview: true, image: 'assets/purezza/petalosa-bottles.png', category: 'Water Solutions', variant: 'default',
   tagline: 'Eco-friendly glass bottle range for hospitality',
-  description: 'Reusable Purezza glass serving bottles designed for busy hospitality venues. The wider mouth, neck and shoulder shape and glass weight are tailored for water flow, cleanability, speed of refill and ergonomics, and the bottles and caps replace pre-packaged bottled water.',
+  description: 'Reusable Purezza glass serving bottles designed for busy hospitality venues. The wider mouth, neck and shoulder shape and glass weight are tailored for water flow, ease of cleaning, speed of refill and ergonomics, and the bottles and caps replace pre-packaged bottled water.',
   tags: ['750ml', 'Still & Sparkling', 'Reusable'],
   brochure: 'petalosa-bottles.pdf',
   specs: [{ label: 'Sizes', value: '750ml' }, { label: 'Variants', value: 'Still and sparkling' }, { label: 'Height', value: 'Under 28cm, fits standard 30cm glass washers' }, { label: 'Construction', value: 'Thick glass with weighted base' }, { label: 'Reusable', value: 'Bottles and caps' }, { label: 'Standard', value: 'TEC 7 compliant for carbonated beverage bottles' }] },
- { name: 'Purezza Glass Bottles', hideFaqs: true, hideOverview: true, image: 'assets/purezza/bottles.png', category: 'Water Solutions', variant: 'default',
+ { name: 'Purezza Glass Bottles', noBrochure: true, hideFaqs: true, hideOverview: true, image: 'assets/purezza/bottles.png', category: 'Water Solutions', variant: 'default',
   tagline: 'Branded glass bottles for serving Purezza water',
-  description: 'Purezza Premium Water glass bottles with stainless steel caps, in 750ml and 360ml sizes, for filling at a Purezza unit and serving at the table.',
+  description: 'More economical re-usable glass bottles with stainless steel caps in 750ml and 360ml sizes, for filling at a Purezza unit and serving at the table.',
   tags: ['750ml & 360ml', 'Glass', 'Stainless Steel Cap'],
   specs: [{ label: 'Sizes', value: '750ml and 360ml' }, { label: 'Material', value: 'Glass with stainless steel cap' }, { label: 'Branding', value: 'Purezza Premium Water' }] },
 ];
@@ -623,14 +624,16 @@ const PRODUCTS_RECYCLING = [
   tagline: 'Automatic shredding machine for disposable plastic and paper cups',
   description: 'Shreds disposable paper cups automatically on deposit, reducing waste volume by up to 7x. Waste is collected in the container below, with an integrated sanitising system, an incentive reward system and a tablet touchscreen.',
   tags: ['Up to 7x Volume Reduction', 'Automated Operation', 'Incentive Reward System'],
-  brochure: 'recycling-options.pdf',
-  specs: [{ label: 'Waste Type', value: 'Disposable Plastic & Paper Cups' }, { label: 'Telemetry', value: 'Included' }, { label: 'Interface', value: 'Tablet Touchscreen' }] },
+  brochure: 'tritech-shredder.pdf',
+  specs: [{ label: 'Waste Type', value: 'Disposable Plastic or Paper Cups' }, { label: 'Telemetry', value: 'Included' }, { label: 'Dimensions (WxDxH)', value: '400 x 550 x 1830mm' }, { label: 'Interface', value: 'Tablet Touchscreen' }],
+  details: ['Suited to canteens, staff areas and any site working to cut waste volumes. We advise on placement, collection frequency and how the unit fits your existing waste process.', 'Installation, servicing and repairs are carried out by our own teams.'] },
  { name: 'Tritech Compactor', category: 'Recycling', variant: 'accent', image: 'assets/tritech-compactor-v5.png',
   tagline: 'Automatic compacting machine for plastic bottles and cans',
   description: 'Compacts PET plastic bottles of different sizes or beverage cans automatically on deposit. Waste is collected in the container below, with telemetry included, an incentive reward system for staff and a tablet touchscreen.',
   tags: ['Capacity: 350 Bottles/Cans', 'Automated Operation', 'Incentive Reward System'],
-  brochure: 'recycling-options.pdf',
-  specs: [{ label: 'Waste Type', value: 'PET Plastic Bottles & Beverage Cans' }, { label: 'Capacity', value: '350 PET bottles/cans' }, { label: 'Telemetry', value: 'Included' }, { label: 'Interface', value: 'Tablet Touchscreen' }] },
+  brochure: 'tritech-compactor.pdf',
+  specs: [{ label: 'Waste Type', value: 'PET Plastic Bottles & Beverage Cans' }, { label: 'Dimensions (WxDxH)', value: '400 x 550 x 1830mm' }, { label: 'Telemetry', value: 'Included' }, { label: 'Interface', value: 'Tablet Touchscreen' }],
+  details: ['Suited to canteens, staff areas and any site working to cut waste volumes. We advise on placement, collection frequency and how the unit fits your existing waste process.'] },
 ];
 PRODUCTS.push(...PRODUCTS_RECYCLING);
 
@@ -768,7 +771,7 @@ class Component extends DCLogic {
   const withBrochure = (p) => ({
    ...p,
    brochureHref: 'assets/brochures/' + (p.brochure || p.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '') + '.pdf'),
-   brochureStyle: 'display:inline-flex;align-items:center;gap:8px;border:1.5px solid #1C1C1A;color:#1C1C1A;padding:14px 24px;border-radius:999px;font-size:14.5px;font-weight:600;white-space:nowrap;',
+   brochureStyle: p.noBrochure ? 'display:none;' : 'display:inline-flex;align-items:center;gap:8px;border:1.5px solid #1C1C1A;color:#1C1C1A;padding:14px 24px;border-radius:999px;font-size:14.5px;font-weight:600;white-space:nowrap;',
   });
 
   const withImage = (p) => ({
@@ -792,7 +795,7 @@ class Component extends DCLogic {
   }));
 
   const BLURBS = {
-   'Vending Machines': 'Snack, drink and combo machines with dual temperature zones, refrigeration and capacities from 180 to 312 items.',
+   'Vending Machines': 'Snack and can vending machines with dual temperature zones, refrigeration and capacities from 180 to 280 items.',
    'Hot Beverage Solutions': 'Bean-to-cup, fresh brew and instant machines with fresh milk, touchscreen selection and fully customisable drinks.',
    'Water Solutions': 'Plumbed-in and under-counter coolers serving cold, ambient and sparkling water with UVC purification and filtration.',
    'Payment Solutions': 'Cashless, card and mobile payment systems with real-time reporting that retrofit to your existing machines.',
@@ -821,7 +824,7 @@ class Component extends DCLogic {
     { q: 'What happens if someone places their hand inside the shredder opening?', a: "Safety is built into the design. The shredding process will not start while the safety flap is open. In addition, the shredding blades are positioned beyond the reach of an operator's arm, providing an added layer of protection." },
    ],
    'Vending Machines': [
-    { q: 'Which vending machines do you offer?', a: 'There are three machines in the range. The Palma Hz70 is the standard combo for offices and smaller sites. The Palma Hz87 is the high capacity combo for busier sites. The Palma Hz87 Premium adds a selective belt for sandwiches and wraps.' },
+    { q: 'Which vending machines do you offer?', a: 'There are three machines in the range. The Palma Hz70 is the standard snack and can machine for offices and smaller sites. The Palma Hz87 is the high capacity snack and can machine for busier sites. The Palma Hz87 Premium adds a selective belt for sandwiches and wraps.' },
     { q: 'How many products can each machine hold?', a: 'The Palma Hz70 carries 180 items (60 drinks, 120 snacks). The Hz87 carries 280 (120 drinks, 160 snacks). The Hz87 Premium carries 220, made up of 40 drinks, 160 snacks and 20 sandwiches or wraps.' },
     { q: 'Can one machine hold both cold drinks and snacks?', a: 'Yes. Every machine in the range runs two independently controlled temperature zones: lower trays at 4°C to 10°C for chilled cans and bottles, upper trays at 14°C to 25°C for confectionery and snacks.' },
     { q: 'Which payment methods are supported?', a: 'The Palma Hz70, Hz87 and Hz87 Premium take notes, coins and cashless payment through Nayax, and a debit, credit and virtual card facility can be added.' },
@@ -831,13 +834,12 @@ class Component extends DCLogic {
     { q: 'How energy efficient are the machines?', a: 'Cabinets are fully foam insulated with double glazed viewing windows and LED internal lighting, and all three machines use R-134a refrigerant.' },
    ],
    'Hot Beverage Solutions': [
-    { q: 'Which hot beverage machines do you offer?', a: 'There are eight machines in the range. The Azkoyen Novara DFB is a free standing double fresh brew machine for coffee and tea. The Azkoyen Zen DFB is a compact, fully automatic fresh bean machine. The Azkoyen Vitro X1 MIA is a fresh bean brewer with a fresh milk fridge. The Saeco Magic is the most compact fresh bean machine at 280mm wide. The Gaggia Milano La Brillante is bean to cup with two instant hoppers. The Jetinno JL33 has dual grinders and over 15 beverages. The Jofemar Orion G23 is a fresh bean brewer with an aluminium boiler. The Ascaso + Grinder is a multi-group barista machine for a trained operator.' },
-    { q: 'Instant, fresh bean or barista?', a: 'All three. The Azkoyen Zen DFB, Azkoyen Vitro X1 MIA, Saeco Magic and Jofemar Orion G23 grind fresh beans per cup. The Gaggia Milano La Brillante combines bean to cup with two instant hoppers, and the Azkoyen Novara DFB brews fresh coffee and tea. The Ascaso + Grinder is a barista set for a trained operator.' },
-    { q: 'Which machine suits a busy site?', a: 'The free standing Azkoyen Novara DFB is built for continuous use, with an auto cup dispenser. The Jetinno JL33 serves over 15 beverages from dual grinders. For small offices, the Saeco Magic at 280mm wide and the Gaggia Milano La Brillante at 308mm wide fit on a counter top.' },
-    { q: 'Fresh milk or powder?', a: 'The Azkoyen Vitro X1 MIA has a fresh milk fridge, the Jetinno JL33 froths fresh milk with dual boilers and pumps, the Gaggia Milano La Brillante uses Prime Milk automatic froth, and the Saeco Magic offers one touch high speed milk. The Azkoyen Zen DFB uses powder milk.' },
-    { q: 'Can we serve freshly brewed tea?', a: 'Yes. The Azkoyen Novara DFB offers double fresh brew for coffee and tea. Every machine can also serve hot water for tea bags, and we supply tea and hot chocolate.' },
+    { q: 'Which hot beverage machines do you offer?', a: 'There are eight machines in the range. The Azkoyen Novara DFB is a free standing double fresh brew machine for coffee and tea. The Azkoyen Zen DFB is a compact, fully automatic fresh bean machine. The Azkoyen Vitro X1 MIA is a fresh bean brewer with a fresh milk fridge. The Saeco Magic is the most compact fresh bean machine with a fresh milk fridge. The Gaggia Milano La Brillante is bean to cup with two instant hoppers and a fresh milk fridge. The Jetinno JL33 has dual grinders and a fresh milk fridge. The Jofemar Orion G23 is a fresh bean brewer with an aluminium boiler. The Ascaso + Grinder is a multi-group barista machine for a trained operator.' },
+    { q: 'What products can be dispensed?', a: 'Instant coffee, bean to cup or barista.' },
+    { q: 'Which hot beverage machine is suitable for a high capacity site?', a: 'The free standing Azkoyen Novara DFB or Zen DFB is built for continuous use, with an auto cup dispenser.' },
+    { q: 'Fresh milk or powder milk?', a: 'The Azkoyen Vitro X1 MIA has a fresh milk fridge, the Jetinno JL33 froths fresh milk with dual boilers and pumps, the Gaggia Milano La Brillante uses Prime Milk automatic froth, and the Saeco Magic offers one touch high speed milk. The Azkoyen Zen DFB uses powder milk.' },
+    { q: 'Do any hot beverage machines serve freshly brewed tea?', a: 'Yes. The Azkoyen Novara DFB and Zen DFB offer double fresh brew for coffee and fresh leaf tea.' },
     { q: 'How many drinks can staff choose from?', a: 'It depends on the model: over 15 beverages on the Jetinno JL33, a 12 selection touch panel on the Azkoyen Vitro X1 MIA, and a 7 inch touchscreen menu on the Gaggia Milano La Brillante. Drink menus, strengths and volumes are configured at installation.' },
-    { q: 'Which payment methods are supported?', a: 'Cashless payment through Nayax across the range, with telemetry supported so usage and faults can be monitored remotely.' },
     { q: 'Do the machines waste disposable cups?', a: 'The Azkoyen Novara DFB has a cup detector, so it will not dispense a cup when the user brings their own. The Azkoyen Novara DFB and Azkoyen Zen DFB both include an auto cup dispenser.' },
     { q: 'Do you supply the coffee?', a: 'Yes. Instant, filter and whole bean, plus tea, hot chocolate, milk and sundries, on a standing order or on demand.' },
    ],
@@ -886,11 +888,11 @@ class Component extends DCLogic {
    "Waterlogic 100": [
     {
      "q": "What water options does the WL100 offer?",
-     "a": "The WL100 provides cold and ambient water."
+     "a": "Cold and ambient water."
     },
     {
      "q": "Does the WL100 have built-in water filtration?",
-     "a": "Yes. The WL100 features high-performance carbon filtration to help reduce common water contaminants, chlorine and unwanted tastes and odours."
+     "a": "Yes, it features high-performance carbon filtration to help reduce common water contaminants, chlorine and unwanted tastes and odours."
     },
     {
      "q": "What temperature is the water kept at?",
@@ -900,11 +902,11 @@ class Component extends DCLogic {
    "The River": [
     {
      "q": "What water options does this river cooler offer?",
-     "a": "The River has cold water only."
+     "a": "Cold water only."
     },
     {
      "q": "Does the cooler have built-in filtration?",
-     "a": "Yes. The River has carbon filtration."
+     "a": "Yes. It has carbon filtration."
     },
     {
      "q": "What temperature is the water kept at?",
@@ -950,15 +952,15 @@ class Component extends DCLogic {
    "Frizzante Mini": [
     {
      "q": "What type of water does the Frizzante Mini dispense?",
-     "a": "The Frizzante Mini offers cold, ambient and sparkling water."
+     "a": "Cold, ambient and sparkling water."
     },
     {
      "q": "How much water does the Frizzante Mini dispense per hour?",
-     "a": "The Frizzante Mini dispenses up to 30L/hr."
+     "a": "Up to 30L/hr."
     },
     {
      "q": "Does the Frizzante Mini have built-in water purification technology?",
-     "a": "Yes. The Frizzante Mini uses performance water filtration to help reduce impurities and improve water taste and quality."
+     "a": "Yes. It uses performance water filtration to help reduce impurities and improve water taste and quality."
     },
     {
      "q": "Does the Frizzante Mini require under-counter installation?",
@@ -968,15 +970,15 @@ class Component extends DCLogic {
    "Frizzante 80 Manual": [
     {
      "q": "What type of water does the Frizzante 80 Manual dispense?",
-     "a": "The Frizzante 80 Manual dispenses cold, ambient and sparkling water."
+     "a": "Cold, ambient and sparkling water."
     },
     {
      "q": "How much water does the Frizzante 80 Manual dispense per hour?",
-     "a": "The Frizzante 80 Manual dispenses up to 80L/hr."
+     "a": "Up to 80L/hr."
     },
     {
      "q": "Does the Frizzante 80 Manual have built-in water purification technology?",
-     "a": "Yes, the Frizzante 80 Manual features high-performance water filtration to help reduce impurities and improve water taste and quality."
+     "a": "Yes, it features high-performance water filtration to help reduce impurities and improve water taste and quality."
     },
     {
      "q": "Does the Frizzante 80 Manual require under-counter installation?",
@@ -986,15 +988,15 @@ class Component extends DCLogic {
    "Purezza T-Bar Tower": [
     {
      "q": "What type of water does the T-Bar dispense?",
-     "a": "The T-Bar provides cold, ambient and sparkling water."
+     "a": "Cold, ambient and sparkling water."
     },
     {
      "q": "How much water does the T-Bar dispense per hour?",
-     "a": "The T-Bar pairs with the Frizzante 80 Box system, which dispenses 80L/hr."
+     "a": "It pairs with the Frizzante 80 Box system, which dispenses 80L/hr."
     },
     {
      "q": "Does the T-Bar have built-in water purification technology?",
-     "a": "The T-Bar works with an under-counter Frizzante 80 Box, which has performance filtration and ice-bath technology."
+     "a": "It works with an under-counter Frizzante 80 Box, which has performance filtration and ice-bath technology."
     },
     {
      "q": "Does the T-Bar require under-counter installation?",
@@ -1004,11 +1006,11 @@ class Component extends DCLogic {
    "Murano Tower": [
     {
      "q": "What type of water does the Murano dispense?",
-     "a": "The Murano dispenses cold, ambient and sparkling water."
+     "a": "Cold, ambient and sparkling water."
     },
     {
      "q": "How much water does the Murano dispense per hour?",
-     "a": "The Murano pairs with the Frizzante 80 Box system, which dispenses up to 80L/hr."
+     "a": "It pairs with the Frizzante 80 Box system, which dispenses up to 80L/hr."
     },
     {
      "q": "Does the Murano have built-in water purification technology?",
@@ -1026,7 +1028,7 @@ class Component extends DCLogic {
     },
     {
      "q": "How much water does the Campione dispense per hour?",
-     "a": "The Campione pairs with the Frizzante 80 Box system, which dispenses up to 80L/hr."
+     "a": "It pairs with the Frizzante 80 Box system, which dispenses up to 80L/hr."
     },
     {
      "q": "Does the Campione have built-in water purification technology?",
@@ -1036,11 +1038,11 @@ class Component extends DCLogic {
    "Waterlogic 7 Firewall": [
     {
      "q": "What water options does the WL7 offer?",
-     "a": "The WL7 offers up to five water options: cold, sparkling, ambient, hot and extra-hot water depending on the configuration selected."
+     "a": "Cold, sparkling, ambient, hot and extra-hot water depending on the configuration selected."
     },
     {
      "q": "Does the WL7 have built-in water filtration?",
-     "a": "Yes. The WL7 includes a high-performance carbon block filtration system, which helps reduce impurities and improve water taste and odour."
+     "a": "Yes, a high-performance carbon block filtration system, which helps reduce impurities and improve water taste and odour."
     },
     {
      "q": "What is Firewall Technology?",
@@ -1054,11 +1056,11 @@ class Component extends DCLogic {
    "Waterlogic 2 Firewall": [
     {
      "q": "What water options does the WL2 offer?",
-     "a": "The WL2 offers cold and ambient water on tap."
+     "a": "Cold and ambient water on tap."
     },
     {
      "q": "Does the WL2 have built-in water filtration?",
-     "a": "Yes. The WL2 features a carbon block filtration system to help reduce impurities and improve water taste and quality."
+     "a": "Yes - a carbon block filtration system to help reduce impurities and improve water taste and quality."
     },
     {
      "q": "What is Firewall Technology?",
@@ -1090,7 +1092,7 @@ class Component extends DCLogic {
     },
     {
      "q": "What are the dimensions of the Azkoyen Zen DFB?",
-     "a": "480 x 590 x 842mm."
+     "a": "W x D x H: 480 x 590 x 842mm."
     },
     {
      "q": "What power supply does the Azkoyen Zen DFB need?",
@@ -1232,7 +1234,7 @@ class Component extends DCLogic {
    "P2 Firewall Bar Classe": [
     {
      "q": "What type of water does the Classe dispense?",
-     "a": "The Classe dispenses purified cold and sparkling water."
+     "a": "Cold and sparkling water."
     },
     {
      "q": "How much water does the Classe dispense per hour?",
@@ -1250,19 +1252,19 @@ class Component extends DCLogic {
    "Legend Classic Black": [
     {
      "q": "What water options does the Legend Classic offer?",
-     "a": "The Legend Classic provides cold, ambient and hot water, offering convenient hydration throughout the workplace."
+     "a": "Cold, ambient and hot water"
     },
     {
      "q": "Does the Legend Classic have built-in water filtration?",
-     "a": "Yes. The Legend Classic includes a manual re-fillable 19L bottle with a filtration system to help improve water quality and taste."
+     "a": "Yes. It has a carbon filtration system."
     },
     {
      "q": "Plumbed-in or bottled?",
-     "a": "Bottled. The Legend Classic is a manual refillable bottled water cooler."
+     "a": "Bottled. It is a manual refillable bottled water cooler."
     },
     {
      "q": "What temperature is the water kept at?",
-     "a": "The Legend Classic uses a compressor-driven cooling system for chilled water and a heating system for hot water."
+     "a": "It uses a compressor-driven cooling system for chilled water and a heating system for hot water."
     }
    ],
    "Onyx Contactless Bank Card Device": [
@@ -1344,7 +1346,7 @@ class Component extends DCLogic {
    toggleOverview: () => this.setState({ overviewOpen: !this.state.overviewOpen }),
    overviewToggleLabel: this.state.overviewOpen ? 'Read less' : 'Read more',
    overviewClampStyle: this.state.overviewOpen ? '' : 'max-height:112px;overflow:hidden;',
-   moreSpecsStyle: this.state.overviewOpen ? '' : 'display:none;',
+   moreSpecsStyle: this.state.overviewOpen && this.state.selectedProduct && withSpecSplit(this.state.selectedProduct).specsRest.length ? '' : 'display:none;',
    selectedProduct: this.state.selectedProduct ? withSpecSplit(withBrochure(withOverview(withImage(this.state.selectedProduct)))) : { imgRef: () => {}, tags: [], specs: [], specsKey: [], specsRest: [], overview: [], category: '', name: '', tagline: '', description: '' },
    catalogueStyle: this.state.selectedProduct ? 'display:none;' : '',
    detailStyle: this.state.selectedProduct ? '' : 'display:none;',
@@ -1367,7 +1369,7 @@ class Component extends DCLogic {
       blurb: 'Free standing and tabletop dispensers for offices, factories, educational spaces, warehouses and hospitals installed and technically supported by our in house teams.',
       names: ['Waterlogic 7 Firewall', 'Waterlogic 2 Firewall', 'Waterlogic 100', 'Legend Classic Black', 'The River'] },
     { eyebrow: 'Also available', title: 'Purezza range', highlight: false, href: 'https://www.purezzawater.com/', linkLabel: 'View Purezza website',
-      blurb: 'Premium plumbed-in taps and counter units serving cold, ambient and sparkling water, with carbon filtration and UVC purification built in. Built in stainless steel and tempered glass for front and back of house areas.',
+      blurb: 'Premium plumbed-in taps and counter units serving cold, ambient and sparkling water, with carbon filtration and Firewall UVC purification. Built in stainless steel and tempered glass for front and back of house areas.',
       names: ['P2 Firewall Bar Classe', 'P1 Bar Series E', 'P1 Bar Series B', 'Campione Tower - 2 or 3 Way Tap', 'Murano Tower', 'Purezza T-Bar Tower', 'Frizzante 80 Manual', 'Frizzante Mini', 'Petalosa Bottles', 'Purezza Glass Bottles'] },
    ].map(g => ({
     eyebrow: g.eyebrow,
