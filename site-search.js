@@ -40,6 +40,7 @@
     ['The River', 'Water Solutions', 'Stainless steel cold water dispenser'],
     ['Legend Classic Black', 'Water Solutions', 'Manually refilled, cold, ambient and hot'],
     ['Petalosa Bottles', 'Water Solutions', 'Eco-friendly glass bottle range for hospitality'],
+    ['Inline UVC Purification System', 'Water Solutions', 'Retrofit UVC purification for any Purezza system'],
     ['VPos Touch Bank Card Device', 'Payment Solutions', 'All-in-one cashless bank payments'],
     ['Onyx Contactless Bank Card Device', 'Payment Solutions', 'Sleek tap-and-go contactless reader'],
     ['Electronic Cashless Control System', 'Payment Solutions', 'Multi-standard cashless and cash management'],

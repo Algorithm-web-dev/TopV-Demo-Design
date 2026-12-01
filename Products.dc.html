@@ -499,7 +499,7 @@ const PRODUCTS_WATER = [
   details: [
    'A high-flow countertop water dispenser designed for restaurants, cafés and hospitality venues. The B Series delivers chilled and sparkling water, with a stainless-steel exterior and backlit front panel.',
   ] },
- { name: 'Campione Tower - 2 or 3 Way Tap', title: 'Campione Tower -\n2 or 3 Way Tap', image: 'assets/campione-tower-box.png', category: 'Water Solutions', variant: 'accent',
+ { name: 'Campione Tower - 2 or 3 Way Tap', title: 'Campione Tower -\n2 or 3 Way Tap', image: 'assets/campione-tower-box-v2.png', category: 'Water Solutions', variant: 'accent',
   tagline: 'Where space is limited',
   description: 'Offers 2 or 3 water options: cold, ambient and sparkling, with ice cold water produced using Ice Bath cooling technology and high performance filtration. Supplied with the Frizzante 80 Box under-counter unit where ventilation is essential.',
   tags: ['Cold, Ambient & Sparkling', 'Ice Bath Cooling', 'Includes Frizzante 80 Box'],
@@ -566,7 +566,7 @@ const PRODUCTS_WATER = [
    'The unit is compressor driven with a 4L cold water tank and a 1.2L hot tank, and includes a 20L filtering bottle with a carbon filter. The silver drip tray is removable for cleaning.',
    'It runs on a 220V to 240V 50Hz supply, using R134A refrigerant.',
   ] },
- { name: 'Murano Tower', image: 'assets/murano-tower-box.png', category: 'Water Solutions', variant: 'accent',
+ { name: 'Murano Tower', image: 'assets/murano-tower-box-v2.png', category: 'Water Solutions', variant: 'accent',
   tagline: 'A statement of style with a small footprint',
   description: 'A slim counter tower with touch dispensing and a stainless steel drip tray. Supplied with the Frizzante 80 Box under-counter unit where ventilation is essential.',
   tags: ['Small Footprint', 'Touch Dispensing', 'Includes Frizzante 80 Box'],
@@ -591,7 +591,7 @@ const PRODUCTS_WATER = [
   details: [
    'A compact, professional countertop water dispenser designed for venues where space is limited. The Frizzante Mini offers chilled, ambient and sparkling water, with configurations also available for hot water dispensing. Its compact design makes it suitable for cafés, bars and smaller hospitality environments.',
   ] },
- { name: 'Purezza T-Bar Tower', image: 'assets/purezza-t-bar-box.png', category: 'Water Solutions', variant: 'default',
+ { name: 'Purezza T-Bar Tower', image: 'assets/purezza-t-bar-box-v2.png', category: 'Water Solutions', variant: 'default',
   tagline: 'Contemporary design with the flexibility to fit any setting',
   description: 'A black counter tower with three dispensing points and intuitive medallion taps. It serves cold, ambient and sparkling water. Supplied with the Frizzante 80 Box under-counter unit where ventilation is essential.',
   tags: ['3 Dispensing Points', 'Black', 'Includes Frizzante 80 Box'],
@@ -613,6 +613,12 @@ const PRODUCTS_WATER = [
   description: 'More economical re-usable glass bottles with stainless steel caps in 750ml and 360ml sizes, for filling at a Purezza unit and serving at the table.',
   tags: ['750ml & 360ml', 'Glass', 'Stainless Steel Cap'],
   specs: [{ label: 'Sizes', value: '750ml and 360ml' }, { label: 'Material', value: 'Glass with stainless steel cap' }, { label: 'Branding', value: 'Purezza Premium Water' }] },
+ { name: 'Inline UVC Purification System', hideFaqs: true, hideOverview: true, image: 'assets/purezza/inline-uvc.png', category: 'Water Solutions', variant: 'default',
+  tagline: 'Premium protection for any Purezza system',
+  description: 'Offers one of the highest levels of microbiological protection in the industry, eliminating up to 99.9999% of waterborne bacteria and viruses. Unlike a standard UVC inline lamp, the Inline UVC Purification System neutralises pathogens instantly, and it can be retrofitted to any existing Purezza system.',
+  tags: ['Up to 99.9999% Protection', 'Retrofit Compatible', 'Hospitality-Ready'],
+  brochure: 'inline-uvc-purification-system.pdf',
+  specs: [{ label: 'Dimensions (WxDxH)', value: '390 x 100 x 220mm' }, { label: 'Unit', value: 'Including bulkhead and fixing bracket' }, { label: 'Protection', value: 'Eliminates up to 99.9999% of waterborne bacteria and viruses' }, { label: 'Installation', value: 'Retrofits to any existing Purezza system' }, { label: 'Business benefits', value: 'Added guest safety and peace of mind\nStronger brand reputation\nReduced hygiene risks\nMaximised long-term value of equipment' }] },
 ];
 PRODUCTS.push(...PRODUCTS_WATER);
 
@@ -775,7 +781,7 @@ componentDidMount() {
   const COFFEE_ORDER = ['Azkoyen Novara DFB', 'Azkoyen Zen DFB', 'Azkoyen Vitro X1 MIA', 'Saeco Magic', 'Gaggia Milano La Brillante', 'Jetinno JL33', 'Jofemar Orion G23', 'Ascaso + Grinder'];
   const coffeeRank = (p) => { const i = COFFEE_ORDER.indexOf(p.name); return i === -1 ? 999 : i; };
   // Water products follow the Water Solutions page: Top Coolers range first, then Purezza.
-  const WATER_ORDER = ['Waterlogic 7 Firewall', 'Waterlogic 2 Firewall', 'Waterlogic 100', 'Legend Classic Black', 'The River', 'P2 Firewall Bar Classe', 'P1 Bar Series E', 'P1 Bar Series B', 'Campione Tower - 2 or 3 Way Tap', 'Murano Tower', 'Purezza T-Bar Tower', 'Frizzante 80 Manual', 'Frizzante Mini', 'Petalosa Bottles', 'Purezza Glass Bottles'];
+  const WATER_ORDER = ['Waterlogic 7 Firewall', 'Waterlogic 2 Firewall', 'Waterlogic 100', 'Legend Classic Black', 'The River', 'P2 Firewall Bar Classe', 'P1 Bar Series E', 'P1 Bar Series B', 'Campione Tower - 2 or 3 Way Tap', 'Murano Tower', 'Purezza T-Bar Tower', 'Frizzante 80 Manual', 'Frizzante Mini', 'Petalosa Bottles', 'Purezza Glass Bottles', 'Inline UVC Purification System'];
   const waterRank = (p) => { const i = WATER_ORDER.indexOf(p.name); return i === -1 ? 999 : i; };
   const base = this.state.activeFilter === 'All Products'
    ? PRODUCTS_VIEW
