@@ -223,19 +223,20 @@
   footer > div:first-child > div:last-child { grid-column: 1 / -1; }
 }
 
-/* Footer on phones: clear stacked structure */
+/* Footer on phones: brand block, then Products / Company / Support in one row */
 @media (max-width: 560px) {
   footer { padding-top: 48px !important; padding-bottom: 28px !important; }
-  footer > div:first-child { gap: 36px 20px !important; }
+  footer > div:first-child { grid-template-columns: repeat(3, minmax(0,1fr)) !important; gap: 28px 14px !important; }
   /* brand block: logo and tagline, with a divider below */
-  footer > div:first-child > div:first-child { padding-bottom: 32px; border-bottom: 1px solid #E1E4E8; }
+  footer > div:first-child > div:first-child { grid-column: 1 / -1; padding-bottom: 28px; border-bottom: 1px solid #E1E4E8; }
   footer > div:first-child > div:first-child p { max-width: none !important; }
-  /* Support sits full width, listed in a column like Products and Company */
-  footer > div:first-child > div:last-child { padding-top: 32px; border-top: 1px solid #E1E4E8; }
-  footer > div:first-child > div:last-child > div:last-child { flex-direction: column !important; gap: 12px !important; }
-  footer > div:first-child a { font-size: 15px !important; }
+  /* three link columns share one row */
+  footer > div:first-child > div:last-child { grid-column: auto !important; }
+  footer > div:first-child > div:not(:first-child) > div:first-child { font-size: 10.5px !important; letter-spacing: 1.2px !important; margin-bottom: 12px !important; }
+  footer > div:first-child > div:not(:first-child) > div:last-child { flex-direction: column !important; gap: 9px !important; font-size: 12.5px !important; line-height: 1.35; }
+  footer > div:first-child > div:not(:first-child) a { font-size: 12.5px !important; }
   /* bottom bar: links, then copyright, then tagline */
-  footer > div:last-child { margin-top: 36px !important; padding-top: 24px !important; gap: 10px !important; }
+  footer > div:last-child { margin-top: 32px !important; padding-top: 22px !important; gap: 10px !important; }
   footer > div:last-child > div:first-child { gap: 24px !important; margin-bottom: 6px; }
 }
 
