@@ -296,3 +296,14 @@ button[aria-label^="Testimonial "]::after { content: ""; position: absolute; ins
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
+
+/* FAQs on phones: same text scale as the rest of the page */
+@media (max-width: 700px) {
+  [data-faq-q] { padding: 16px 18px !important; font-size: 15px !important; font-weight: 600 !important; line-height: 1.4 !important; gap: 14px !important; }
+  [data-faq-q] > span:last-child { font-size: 18px !important; }
+  [data-faq-a] { margin: 0 18px 18px !important; font-size: 14.5px !important; line-height: 1.6 !important; }
+  [data-faq-q] { min-height: 0 !important; }
+  div:has(> [data-faq-q]) { border-radius: 14px !important; }
+  section:has([data-faq-q]) h2 { margin-bottom: 22px !important; }
+  div:has(> div > [data-faq-q]) { gap: 10px !important; }
+}
