@@ -783,10 +783,16 @@ componentDidMount() {
   // Water products follow the Water Solutions page: Top Coolers range first, then Purezza.
   const WATER_ORDER = ['Waterlogic 7 Firewall', 'Waterlogic 2 Firewall', 'Waterlogic 100', 'Legend Classic Black', 'The River', 'P2 Firewall Bar Classe', 'P1 Bar Series E', 'P1 Bar Series B', 'Campione Tower - 2 or 3 Way Tap', 'Murano Tower', 'Purezza T-Bar Tower', 'Frizzante 80 Manual', 'Frizzante Mini', 'Petalosa Bottles', 'Purezza Glass Bottles', 'Inline UVC Purification System'];
   const waterRank = (p) => { const i = WATER_ORDER.indexOf(p.name); return i === -1 ? 999 : i; };
+  // All Products: vending, then coffee, then water (Top Coolers, then Purezza), then payment and recycling.
+  const CATEGORY_ORDER = ['Vending Machines', 'Hot Beverage Solutions', 'Water Solutions', 'Payment Solutions', 'Recycling'];
+  const catRank = (p) => { const i = CATEGORY_ORDER.indexOf(p.category); return i === -1 ? 99 : i; };
+  const withinRank = (p) => p.category === 'Hot Beverage Solutions' ? coffeeRank(p) : p.category === 'Water Solutions' ? waterRank(p) : 0;
+  const ordered = PRODUCTS_VIEW.map((p, i) => ({ p, i }))
+   .sort((a, b) => (catRank(a.p) - catRank(b.p)) || (withinRank(a.p) - withinRank(b.p)) || (a.i - b.i))
+   .map(x => x.p);
   const base = this.state.activeFilter === 'All Products'
-   ? PRODUCTS_VIEW
-   : PRODUCTS_VIEW.filter(p => p.category === this.state.activeFilter)
-   .slice().sort((a, b) => (a.category === 'Hot Beverage Solutions' && b.category === 'Hot Beverage Solutions') ? coffeeRank(a) - coffeeRank(b) : (a.category === 'Water Solutions' && b.category === 'Water Solutions') ? waterRank(a) - waterRank(b) : 0);
+   ? ordered
+   : ordered.filter(p => p.category === this.state.activeFilter);
   const hasMore = base.length > this.state.visibleCount;
   const visible = base.slice(0, this.state.visibleCount);
   const OVERVIEW_COPY = {
