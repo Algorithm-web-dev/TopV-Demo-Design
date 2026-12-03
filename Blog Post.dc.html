@@ -174,16 +174,16 @@
     <span style="font-family:Inter,sans-serif;font-size:15px;">←</span>Back to home
    </a>
    <div style="font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#C8102E;font-weight:600;margin-bottom:18px;">Keep reading</div>
-   <h2 style="font-family:'Inter',sans-serif;font-weight:700;font-size:42px;line-height:1.1;letter-spacing:-0.03em;margin:0 0 50px;color:#FAFBFC;">Related articles</h2>
-   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+   <h2 style="font-family:'Inter',sans-serif;font-weight:700;font-size:32px;line-height:1.1;letter-spacing:-0.03em;margin:0 0 28px;color:#FAFBFC;">Related articles</h2>
+   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;">
     <sc-for list="{{ relatedPosts }}" as="r" hint-placeholder-count="2">
      <a href="{{ r.href }}" style="background:#232320;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;color:#FAFBFC;transition:transform .22s ease;" style-hover="transform:translateY(-4px);color:#FAFBFC;">
-      <div style="height:200px;position:relative;background:#1C1C1A;overflow:hidden;">
+      <div style="height:150px;position:relative;background:#1C1C1A;overflow:hidden;">
        <img ref="{{ r.imgRef }}" alt="{{ r.title }}" style="width:100%;height:100%;object-fit:cover;display:block;" />
        <div style="position:absolute;top:14px;left:14px;background:#C8102E;color:#FAFBFC;border-radius:999px;padding:6px 14px;font-size:11px;letter-spacing:1px;text-transform:uppercase;font-weight:700;">{{ r.category }}</div>
       </div>
-      <div style="padding:24px;display:flex;flex-direction:column;flex:1;">
-       <div style="font-size:18px;font-weight:700;line-height:1.35;letter-spacing:-0.02em;margin-bottom:16px;">{{ r.title }}</div>
+      <div style="padding:18px 20px 20px;display:flex;flex-direction:column;flex:1;">
+       <div style="font-size:16px;font-weight:700;line-height:1.35;letter-spacing:-0.01em;margin-bottom:12px;">{{ r.title }}</div>
        <div style="margin-top:auto;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#C8102E;">Read article
         <span style="font-family:'Inter',sans-serif;font-size:13px;">→</span>
        </div>
@@ -670,7 +670,7 @@ componentDidMount() {
      textStyle: b.heading ? 'font-size:16.5px;line-height:1.8;color:#45443F;margin:0 0 34px;' : 'font-size:16.5px;line-height:1.8;color:#45443F;margin:0 0 22px;',
     })),
    },
-   relatedPosts: POSTS.map((p, i) => ({ ...p, href: 'Blog Post.dc.html#post=' + i })).filter((_, i) => i !== idx),
+   relatedPosts: (() => { const all = POSTS.map((p, i) => ({ ...p, href: 'Blog Post.dc.html#post=' + i, _i: i })).filter(p => p._i !== idx); const cur = POSTS[idx] || {}; return all.filter(p => p.category === cur.category).concat(all.filter(p => p.category !== cur.category)).slice(0, 3); })(),
    posts: POSTS,
    visiblePosts: activeTopic === 'View all topics' ? POSTS : POSTS.filter(p => p.category === activeTopic),
    topics: TOPICS.map(label => ({
