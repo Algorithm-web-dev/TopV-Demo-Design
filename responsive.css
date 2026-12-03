@@ -280,3 +280,14 @@ button[aria-label^="Testimonial "]::after { content: ""; position: absolute; ins
 
 /* About "How we work": photo first when the section stacks */
 @media (max-width: 860px) { [data-hww-img] { order: -1; } }
+
+/* Product detail: photo fits the screen and stays in view beside the specs (desktop) */
+@media (min-width: 1025px) {
+  [data-detail-image] {
+    align-self: start;
+    position: sticky !important;
+    top: 112px;
+    min-height: 0 !important;
+    height: clamp(360px, calc(100vh - 230px), 600px);
+  }
+}
