@@ -41,7 +41,11 @@
    [data-cons-close] { display: inline-flex !important; }
    [data-cons-apply] { display: block !important; }
    [data-cons-filter-btn] { display: inline-flex !important; }
+   [data-cons-float] { display: inline-flex !important; }
   }
+  [data-cons-float] { display: none; position: fixed; left: 0; top: 50%; z-index: 1050; align-items: center; gap: 8px; writing-mode: vertical-rl; transform: translate(-110%, -50%) rotate(180deg); background: #C8102E; color: #FAFBFC; border: none; border-radius: 12px 0 0 12px; padding: 16px 10px; font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; box-shadow: 0 10px 28px rgba(200,16,46,0.35); cursor: pointer; transition: transform .3s ease; }
+  [data-cons-float] svg { transform: rotate(90deg); }
+  [data-cons-float].show { transform: translate(0, -50%) rotate(180deg); }
   @media (max-width: 640px) { [data-cons-grid] { grid-template-columns: repeat(2, minmax(0,1fr)) !important; gap: 10px !important; } }
  </style>
  <script src="site-motion.js"></script>
@@ -162,6 +166,7 @@
    <sc-if value="{{ consBrowse }}" hint-placeholder-val="{{ false }}">
     <div data-cons-layout="1" style="display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;align-items:start;">
      <sc-if value="{{ consFilterOpen }}" hint-placeholder-val="{{ false }}"><div data-cons-backdrop="1" onClick="{{ consCloseFilter }}"></div></sc-if>
+     <button data-cons-float="1" aria-label="Open filters" onClick="{{ consOpenFilter }}"><svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="2" y1="4.5" x2="16" y2="4.5"></line><line x1="4.5" y1="9" x2="13.5" y2="9"></line><line x1="7" y1="13.5" x2="11" y2="13.5"></line></svg><span>Filter</span></button>
      <aside data-cons-side="1" data-open="{{ consFilterOpenAttr }}" style="position:sticky;top:112px;max-height:calc(100vh - 132px);overflow-y:auto;background:#FFFFFF;border:1px solid #E1E4E8;border-radius:18px;box-sizing:border-box;">
       <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 22px;border-bottom:1px solid #E1E4E8;font-size:19px;font-weight:700;"><span>Filters</span><button data-cons-close="1" aria-label="Close filters" onClick="{{ consCloseFilter }}" style="display:none;width:36px;height:36px;border-radius:50%;border:1px solid #E1E4E8;background:#FFFFFF;color:#1C1C1A;font-size:18px;line-height:1;cursor:pointer;align-items:center;justify-content:center;padding:0;">✕</button></div>
       <div style="padding:18px 22px;border-bottom:1px solid #E1E4E8;">
@@ -453,6 +458,24 @@ const FILTER_LABELS = ['All', 'Vending Machines', 'Hot Beverage Solutions', 'Wat
 class Component extends DCLogic {
 
  componentDidMount() {
+  if (!this.__floatWatch) {
+   this.__floatWatch = true;
+   const check = () => {
+    const btn = document.querySelector('[data-cons-float]');
+    if (!btn) return;
+    const inline = document.querySelector('[data-cons-filter-btn]');
+    const grid = document.querySelector('[data-cons-grid]');
+    let show = false;
+    if (inline && grid && inline.offsetParent) {
+     const ib = inline.getBoundingClientRect(), gb = grid.getBoundingClientRect();
+     show = ib.bottom < 80 && gb.bottom > window.innerHeight * 0.5;
+    }
+    btn.classList.toggle('show', show && !this.state.consFilterOpen);
+   };
+   window.addEventListener('scroll', check, { passive: true });
+   window.addEventListener('resize', check);
+   setInterval(check, 800);
+  }
   if (this.__anim) return;
   this.__anim = true;
 
