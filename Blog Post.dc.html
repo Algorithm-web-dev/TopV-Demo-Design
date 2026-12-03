@@ -21,6 +21,9 @@
   @keyframes logoMarquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
   @keyframes caretBlink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
   ::selection { background: #C8102E; color: #FAFBFC; }
+  [data-rel-track]::-webkit-scrollbar { display: none; }
+  @media (max-width: 1024px) { [data-rel-track] { grid-template-columns: none !important; grid-auto-columns: calc((100% - 20px) / 2) !important; } }
+  @media (max-width: 700px) { [data-rel-track] { grid-template-columns: none !important; grid-auto-columns: 82% !important; gap: 14px !important; } }
  </style>
  <link rel="stylesheet" href="responsive.css" />
  <script src="quote-cart.js"></script>
@@ -174,16 +177,19 @@
     <span style="font-family:Inter,sans-serif;font-size:15px;">←</span>Back to home
    </a>
    <div style="font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#C8102E;font-weight:600;margin-bottom:18px;">Keep reading</div>
-   <h2 style="font-family:'Inter',sans-serif;font-weight:700;font-size:42px;line-height:1.1;letter-spacing:-0.03em;margin:0 0 50px;color:#FAFBFC;">Related articles</h2>
-   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+   <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin:0 0 28px;">
+    <h2 style="font-family:'Inter',sans-serif;font-weight:700;font-size:32px;line-height:1.1;letter-spacing:-0.03em;margin:0;color:#FAFBFC;">Related articles</h2>
+    <div style="display:flex;gap:10px;flex-shrink:0;"><button aria-label="Previous articles" onClick="{{ relPrev }}" style="width:42px;height:42px;border-radius:50%;border:1px solid rgba(250,251,252,0.25);background:transparent;color:#FAFBFC;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;transition:border-color .2s, background .2s;" style-hover="border-color:#C8102E;background:#C8102E;"><svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="11,4 6,9 11,14"></polyline></svg></button><button aria-label="Next articles" onClick="{{ relNext }}" style="width:42px;height:42px;border-radius:50%;border:1px solid rgba(250,251,252,0.25);background:transparent;color:#FAFBFC;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;transition:border-color .2s, background .2s;" style-hover="border-color:#C8102E;background:#C8102E;"><svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="7,4 12,9 7,14"></polyline></svg></button></div>
+   </div>
+   <div data-rel-track="1" style="display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 40px) / 3);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding-bottom:4px;">
     <sc-for list="{{ relatedPosts }}" as="r" hint-placeholder-count="2">
-     <a href="{{ r.href }}" style="background:#232320;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;color:#FAFBFC;transition:transform .22s ease;" style-hover="transform:translateY(-4px);color:#FAFBFC;">
-      <div style="height:200px;position:relative;background:#1C1C1A;overflow:hidden;">
+     <a href="{{ r.href }}" style="scroll-snap-align:start;background:#232320;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;color:#FAFBFC;transition:transform .22s ease;" style-hover="transform:translateY(-4px);color:#FAFBFC;">
+      <div style="height:150px;position:relative;background:#1C1C1A;overflow:hidden;">
        <img ref="{{ r.imgRef }}" alt="{{ r.title }}" style="width:100%;height:100%;object-fit:cover;display:block;" />
        <div style="position:absolute;top:14px;left:14px;background:#C8102E;color:#FAFBFC;border-radius:999px;padding:6px 14px;font-size:11px;letter-spacing:1px;text-transform:uppercase;font-weight:700;">{{ r.category }}</div>
       </div>
-      <div style="padding:24px;display:flex;flex-direction:column;flex:1;">
-       <div style="font-size:18px;font-weight:700;line-height:1.35;letter-spacing:-0.02em;margin-bottom:16px;">{{ r.title }}</div>
+      <div style="padding:18px 20px 20px;display:flex;flex-direction:column;flex:1;">
+       <div style="font-size:16px;font-weight:700;line-height:1.35;letter-spacing:-0.01em;margin-bottom:12px;">{{ r.title }}</div>
        <div style="margin-top:auto;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#C8102E;">Read article
         <span style="font-family:'Inter',sans-serif;font-size:13px;">→</span>
        </div>
@@ -194,26 +200,6 @@
   </div>
  </section>
 
- <section data-pt="56" data-pb="56" style="background:#FAFBFC;padding:56px 48px 56px;box-sizing:border-box;">
-  <div style="max-width:1200px;margin:0 auto;">
-   <a href="Contact.dc.html" data-home-cta="1" style="position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:40px;min-height:300px;padding:56px 64px;box-sizing:border-box;border-radius:24px;overflow:hidden;background:#0B1426;color:#FAFBFC;transition:transform .25s ease, box-shadow .25s ease;" style-hover="transform:translateY(-3px);box-shadow:0 28px 60px rgba(11,20,38,0.28);color:#FAFBFC;">
-    <div aria-hidden="true" style="position:absolute;right:-160px;top:-200px;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle, rgba(200,16,46,0.45) 0%, rgba(200,16,46,0) 68%);pointer-events:none;"></div>
-    <div style="position:relative;z-index:1;display:flex;flex-direction:column;gap:10px;">
-     <div style="font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#D9D9D5;font-weight:600;">Get in touch</div>
-     <h2 style="font-family:'Inter',sans-serif;font-weight:700;font-size:42px;line-height:1.1;letter-spacing:-0.03em;margin:0;color:#FAFBFC;">Talk to us about your site.</h2>
-     <p style="font-family:'Inter',sans-serif;font-size:17px;line-height:1.7;color:#C9CCD3;margin:4px 0 0;">Tell us what you need and the right person will come back to you.</p>
-     <div style="display:flex;gap:8px;margin-top:20px;">
-      <span style="display:inline-flex;align-items:center;gap:8px;background:#C8102E;color:#FAFBFC;padding:15px 30px;border-radius:999px;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;">Get a Free Quote <span style="font-size:13px;">→</span></span>
-     </div>
-    </div>
-    <div data-home-cta-imgs="1" style="position:relative;z-index:1;display:flex;align-items:flex-end;gap:22px;height:230px;flex-shrink:0;">
-     <img src="assets/cta-vending-trim.png" alt="" loading="lazy" style="height:100%;width:auto;flex-shrink:0;object-fit:contain;display:block;filter:drop-shadow(0 12px 22px rgba(0,0,0,0.4));" />
-     <img src="assets/cta-water-v2.png" alt="" loading="lazy" style="height:88%;width:auto;flex-shrink:0;object-fit:contain;display:block;filter:drop-shadow(0 12px 22px rgba(0,0,0,0.4));" />
-     <img src="assets/cta-gaggia-nokey.png" alt="" loading="lazy" style="height:60%;width:auto;flex-shrink:0;object-fit:contain;display:block;filter:drop-shadow(0 12px 22px rgba(0,0,0,0.4));" />
-    </div>
-   </a>
-  </div>
- </section>
 
  <footer id="contact" style="background:#FAFBFC;padding:80px 48px 32px;box-sizing:border-box;border-top:1px solid #E1E4E8;">
   <div style="display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;max-width:1200px;margin:0 auto;">
@@ -670,7 +656,9 @@ componentDidMount() {
      textStyle: b.heading ? 'font-size:16.5px;line-height:1.8;color:#45443F;margin:0 0 34px;' : 'font-size:16.5px;line-height:1.8;color:#45443F;margin:0 0 22px;',
     })),
    },
-   relatedPosts: POSTS.map((p, i) => ({ ...p, href: 'Blog Post.dc.html#post=' + i })).filter((_, i) => i !== idx),
+   relatedPosts: (() => { const all = POSTS.map((p, i) => ({ ...p, href: 'Blog Post.dc.html#post=' + i, _i: i })).filter(p => p._i !== idx); const cur = POSTS[idx] || {}; return all.filter(p => p.category === cur.category).concat(all.filter(p => p.category !== cur.category)); })(),
+   relPrev: () => { const t = document.querySelector('[data-rel-track]'); if (t) t.scrollBy({ left: -(t.clientWidth + 20), behavior: 'smooth' }); },
+   relNext: () => { const t = document.querySelector('[data-rel-track]'); if (t) t.scrollBy({ left: t.clientWidth + 20, behavior: 'smooth' }); },
    posts: POSTS,
    visiblePosts: activeTopic === 'View all topics' ? POSTS : POSTS.filter(p => p.category === activeTopic),
    topics: TOPICS.map(label => ({
