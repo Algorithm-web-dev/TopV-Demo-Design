@@ -211,7 +211,7 @@
 
 @media (hover: none), (max-width: 900px) { [data-logo-tile]:hover { transform: none !important; } }
 
-@media (max-width: 1024px) { [data-feature-img] { min-height: 0 !important; height: 300px !important; } }
+@media (max-width: 860px) { [data-feature-img] { min-height: 0 !important; height: 300px !important; } }
 
 /* Footer: 2-column grid on tablet and phones */
 @media (max-width: 1024px) {
