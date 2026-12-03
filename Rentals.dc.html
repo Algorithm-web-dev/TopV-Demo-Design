@@ -21,7 +21,15 @@
   @keyframes logoMarquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
   @keyframes caretBlink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
   ::selection { background: #C8102E; color: #FAFBFC; }
-  @media (max-width: 1100px) { [data-prog-grid] { grid-template-columns: 1fr !important; } [data-prog-img] { height: 200px !important; max-width: 260px; } }
+  @media (max-width: 1100px) { [data-prog-grid] { grid-template-columns: 1fr !important; } [data-prog-img] { height: 200px !important; } }
+  @media (max-width: 700px) {
+   [data-prog-img] { height: 180px !important; }
+   div[data-steps][data-steps] { grid-template-columns: repeat(2, minmax(0,1fr)) !important; gap: 22px 16px !important; }
+   [data-steps] > div { padding-top: 16px !important; gap: 6px !important; }
+   [data-steps] > div > div:first-child { font-size: 26px !important; }
+   [data-steps] > div > div:nth-child(2) { font-size: 16px !important; }
+   [data-steps] > div > p { font-size: 14px !important; line-height: 1.55 !important; }
+  }
  </style>
  <link rel="stylesheet" href="responsive.css" />
  <script src="quote-cart.js"></script>
@@ -235,7 +243,7 @@
   <div style="max-width:1200px;margin:0 auto;">
    <div style="font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#C8102E;font-weight:600;margin-bottom:18px;">How it works</div>
    <h2 style="font-family:'Inter',sans-serif;font-weight:700;font-size:clamp(30px,3.6vw,40px);line-height:1.1;letter-spacing:-0.03em;margin:0 0 48px;color:#1C1C1A;text-wrap:balance;">From enquiry to a working machine</h2>
-   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;">
+   <div data-steps="1" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;">
     <div style="border-top:2px solid #D3D7DD;padding-top:24px;display:flex;flex-direction:column;gap:10px;transition:border-color 0.25s ease;cursor:default;" style-hover="border-top-color:#C8102E;"><div style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#C8102E;line-height:1;">01</div><div style="font-size:19px;font-weight:700;color:#1C1C1A;">Consultation</div><p style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.65;color:#45443F;margin:0;">Our team recommends the right machine and programme for your site.</p></div>
     <div style="border-top:2px solid #D3D7DD;padding-top:24px;display:flex;flex-direction:column;gap:10px;transition:border-color 0.25s ease;cursor:default;" style-hover="border-top-color:#C8102E;"><div style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#C8102E;line-height:1;">02</div><div style="font-size:19px;font-weight:700;color:#1C1C1A;">Application</div><p style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.65;color:#45443F;margin:0;">Rental applications are subject to a credit check and a signed debit order.</p></div>
     <div style="border-top:2px solid #D3D7DD;padding-top:24px;display:flex;flex-direction:column;gap:10px;transition:border-color 0.25s ease;cursor:default;" style-hover="border-top-color:#C8102E;"><div style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#C8102E;line-height:1;">03</div><div style="font-size:19px;font-weight:700;color:#1C1C1A;">Installation</div><p style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.65;color:#45443F;margin:0;">Our technicians supply and install the machine.</p></div>
