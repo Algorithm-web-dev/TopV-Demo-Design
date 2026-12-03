@@ -316,3 +316,14 @@ button[aria-label^="Testimonial "]::after { content: ""; position: absolute; ins
   [data-detail-actions] > a[style*="display:none"], [data-detail-actions] > a[style*="display: none"] { display: none !important; }
   [data-detail-actions] > a[style*="display:none"] + a, [data-detail-actions] > a[style*="display: none"] + a { grid-column: 1 / -1; }
 }
+
+/* Product detail on phones: one consistent text size */
+@media (max-width: 700px) {
+  [data-detail-section] h1 + p { font-size: 15px !important; margin-bottom: 16px !important; }
+  [data-detail-section] h1 + p + p { font-size: 15px !important; line-height: 1.65 !important; margin-bottom: 24px !important; }
+  [data-detail-section] [data-detail-actions] ~ div > div[style*="border-radius:999px"],
+  [data-detail-section] [data-detail-actions] ~ div > div[style*="border-radius: 999px"] { font-size: 14px !important; padding: 8px 16px !important; }
+  [data-detail-section] [data-detail-actions] ~ div[style*="flex-wrap"] { margin-bottom: 28px !important; }
+  [data-detail-section] div[style*="justify-content:space-between"][style*="border-top"],
+  [data-detail-section] div[style*="justify-content: space-between"][style*="border-top"] { font-size: 14px !important; padding: 14px 0 !important; }
+}
