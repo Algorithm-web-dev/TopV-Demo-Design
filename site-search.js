@@ -34,6 +34,11 @@
     ['P1 Bar Series E', 'Water Solutions', 'Stylish, efficient, high flow'],
     ['P1 Bar Series B', 'Water Solutions', 'Stylish, efficient, high flow'],
     ['Campione Tower - 2 or 3 Way Tap', 'Water Solutions', 'Where space is limited'],
+    ['Murano Tower', 'Water Solutions', 'A statement of style with a small footprint'],
+    ['Purezza T-Bar Tower', 'Water Solutions', 'Three dispensing points, cold, ambient and sparkling'],
+    ['Frizzante 80 Manual', 'Water Solutions', 'Countertop still and sparkling, up to 80L/hr'],
+    ['Frizzante Mini', 'Water Solutions', 'Compact still and sparkling for hospitality'],
+    ['Purezza Glass Bottles', 'Water Solutions', 'Re-usable glass serving bottles'],
     ['Waterlogic 7 Firewall', 'Water Solutions', 'Up to 4 or 5 types of water'],
     ['Waterlogic 2 Firewall', 'Water Solutions', 'Cold and ambient, up to 30 users'],
     ['Waterlogic 100', 'Water Solutions', 'Economical cold and ambient'],
@@ -69,7 +74,7 @@
     INDEX.push({ group: 'Machines', name: m[0], sub: m[1] + ' · ' + m[2], href: CAT_PAGE[m[1]] + '#product=' + encodeURIComponent(m[0]) });
   });
   CONSUMABLES.forEach(function (c) {
-    INDEX.push({ group: 'Consumables', name: c, sub: 'Consumables price list', href: 'Consumables.dc.html#pricelist' });
+    INDEX.push({ group: 'Consumables', name: c, sub: 'Consumables', href: 'Consumables.dc.html#item=' + encodeURIComponent(c) });
   });
   POSTS.forEach(function (p, i) {
     INDEX.push({ group: 'Blog', name: p[0], sub: p[1] + ' · Blog article', href: 'Blog Post.dc.html#post=' + i });
@@ -208,25 +213,63 @@
     if (btn) { e.preventDefault(); setOpen(true); }
   });
 
-  // deep link: #product=Name opens that product's detail view
-  function openDeepLink() {
-    var m = /#product=([^&]+)/.exec(window.location.hash || '');
-    if (!m) return;
-    var want = decodeURIComponent(m[1]).toLowerCase();
+  // deep links:
+  //   #product=Name  opens that machine's detail view
+  //   #item=Name     scrolls to that consumable's card and highlights it
+  var linkTimer = null;
+  function waitFor(find, done) {
+    if (linkTimer) clearInterval(linkTimer);
     var tries = 0;
-    var iv = setInterval(function () {
+    linkTimer = setInterval(function () {
       tries += 1;
-      var cards = document.querySelectorAll('[data-product-card]');
-      for (var i = 0; i < cards.length; i++) {
-        if ((cards[i].getAttribute('data-product-card') || '').toLowerCase() === want) {
-          cards[i].click();
-          clearInterval(iv);
-          return;
-        }
-      }
-      if (tries > 40) clearInterval(iv);
+      var el = find();
+      if (el) { clearInterval(linkTimer); linkTimer = null; done(el); return; }
+      if (tries > 50) { clearInterval(linkTimer); linkTimer = null; }
     }, 150);
   }
+  function openDeepLink() {
+    var hash = window.location.hash || '';
+    var m = /#product=([^&]+)/.exec(hash);
+    if (m) {
+      var want = decodeURIComponent(m[1]).toLowerCase();
+      waitFor(function () {
+        var cards = document.querySelectorAll('[data-product-card]');
+        for (var i = 0; i < cards.length; i++) {
+          if ((cards[i].getAttribute('data-product-card') || '').toLowerCase() === want) return cards[i];
+        }
+        return null;
+      }, function (card) { card.click(); });
+      return;
+    }
+    var c = /#item=([^&]+)/.exec(hash);
+    if (c) {
+      var wantItem = decodeURIComponent(c[1]).toLowerCase();
+      var resetTried = false;
+      waitFor(function () {
+        var cards = document.querySelectorAll('[data-cons-name]');
+        for (var i = 0; i < cards.length; i++) {
+          if ((cards[i].getAttribute('data-cons-name') || '').toLowerCase() === wantItem && cards[i].offsetParent) return cards[i];
+        }
+        // product hidden by a category filter or the page's own search: show all products
+        if (cards.length && !resetTried) {
+          resetTried = true;
+          var q = document.querySelector('input[placeholder*="Search consumables" i]');
+          if (q && q.value) { var setter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set; setter.call(q, ''); q.dispatchEvent(new Event('input', { bubbles: true })); }
+          var all = Array.prototype.find.call(document.querySelectorAll('button'), function (b) { return /^\s*All products/.test(b.textContent || ''); });
+          if (all) all.click();
+        }
+        return null;
+      }, function (card) {
+        var top = card.getBoundingClientRect().top + window.scrollY - Math.max(110, (window.innerHeight - card.offsetHeight) / 2);
+        window.scrollTo({ top: top, behavior: 'smooth' });
+        card.classList.remove('tv-found');
+        void card.offsetWidth;
+        card.classList.add('tv-found');
+        setTimeout(function () { card.classList.remove('tv-found'); }, 2800);
+      });
+    }
+  }
+  window.addEventListener('hashchange', function () { setOpen(false); openDeepLink(); });
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', openDeepLink);
   else openDeepLink();
