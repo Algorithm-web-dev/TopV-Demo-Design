@@ -277,3 +277,6 @@ button[aria-label^="Testimonial "]::after { content: ""; position: absolute; ins
   [data-home-cta] > div:nth-child(2) > div:last-child { margin-top: 16px !important; }
   [data-blog-cta] { padding: 28px 22px !important; gap: 0 !important; }
 }
+
+/* About "How we work": photo first when the section stacks */
+@media (max-width: 860px) { [data-hww-img] { order: -1; } }
