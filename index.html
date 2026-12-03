@@ -157,7 +157,7 @@
    </div>
    <div data-svc-grid="1" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;">
     <sc-for list="{{ serviceCards }}" as="s" hint-placeholder-count="5">
-     <a href="{{ s.href }}" onMouseEnter="{{ s.onEnter }}" onMouseLeave="{{ s.onLeave }}" style="display:flex;flex-direction:column;background:#FFFFFF;border:1px solid #E1E4E8;color:#1C1C1A;transition:border-color .25s, box-shadow .25s, transform .25s;" style-hover="border-color:#C8102E;box-shadow:0 22px 44px rgba(28,28,26,0.10);transform:translateY(-4px);color:#1C1C1A;">
+     <a href="{{ s.href }}" onMouseEnter="{{ s.onEnter }}" onMouseLeave="{{ s.onLeave }}" style="display:flex;flex-direction:column;background:#FFFFFF;border:1px solid #E1E4E8;border-radius:16px;overflow:hidden;color:#1C1C1A;transition:border-color .25s, box-shadow .25s, transform .25s;" style-hover="border-color:#C8102E;box-shadow:0 22px 44px rgba(28,28,26,0.10);transform:translateY(-4px);color:#1C1C1A;">
       <span style="position:relative;display:flex;align-items:center;justify-content:center;height:260px;background:#F3F4F6;padding:28px;box-sizing:border-box;overflow:hidden;"><img src="{{ s.image }}" alt="{{ s.title }}" loading="lazy" style="{{ s.imgStyle }}"></img></span>
       <span style="display:flex;flex-direction:column;padding:22px 22px 22px;flex:1;">
        <span style="font-size:12px;font-weight:700;letter-spacing:1px;color:#C8102E;margin-bottom:10px;">{{ s.num }}</span>
