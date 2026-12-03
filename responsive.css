@@ -291,3 +291,8 @@ button[aria-label^="Testimonial "]::after { content: ""; position: absolute; ins
     height: clamp(360px, calc(100vh - 230px), 600px);
   }
 }
+
+/* Smooth scrolling for in-page jumps (opening a product, back to list, search results) */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
