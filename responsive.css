@@ -307,3 +307,12 @@ button[aria-label^="Testimonial "]::after { content: ""; position: absolute; ins
   section:has([data-faq-q]) h2 { margin-bottom: 22px !important; }
   div:has(> div > [data-faq-q]) { gap: 10px !important; }
 }
+
+/* Product detail on phones: buttons line up as one tidy block */
+@media (max-width: 700px) {
+  [data-detail-actions] { display: grid !important; grid-template-columns: 1fr 1fr; gap: 10px !important; margin-bottom: 32px !important; }
+  [data-detail-actions] > a { display: flex !important; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 13px 12px !important; font-size: 14px !important; box-sizing: border-box; min-width: 0; }
+  [data-detail-actions] > a:first-child { grid-column: 1 / -1; }
+  [data-detail-actions] > a[style*="display:none"], [data-detail-actions] > a[style*="display: none"] { display: none !important; }
+  [data-detail-actions] > a[style*="display:none"] + a, [data-detail-actions] > a[style*="display: none"] + a { grid-column: 1 / -1; }
+}
