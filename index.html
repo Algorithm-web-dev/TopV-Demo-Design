@@ -42,8 +42,13 @@
    [data-hc-arrow] { display: none !important; }
    [data-hc-inner] { padding: 0 22px !important; }
    [data-svc-grid] { grid-template-columns: repeat(2, minmax(0,1fr)) !important; gap: 12px !important; }
+   [data-svc-grid] > a > span:first-child { height: 160px !important; padding: 18px !important; }
+   [data-svc-grid] > a > span:nth-child(2) { padding: 14px 14px 16px !important; }
+   [data-svc-grid] > a > span:nth-child(2) > span:nth-child(2) { font-size: 15px !important; }
+   [data-svc-grid] > a > span:nth-child(2) > span:nth-child(3) > span { font-size: 12.5px !important; gap: 6px !important; }
+   [data-svc-grid] > a > span:last-child { height: 40px !important; }
   }
-  @media (max-width: 420px) {
+  @media (max-width: 339px) {
    [data-svc-grid] { grid-template-columns: 1fr !important; }
   }
  </style>
@@ -205,7 +210,7 @@
   <div style="position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;max-width:1200px;margin:0 auto;">
    <div>
     <div style="font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#C8102E;font-weight:600;margin-bottom:18px;">Rental Programme</div>
-    <h2 style="font-family:'Inter',sans-serif;font-weight:700;font-size:40px;line-height:1.1;letter-spacing:-0.03em;margin:0 0 24px;">Rent the machine, We'll look after it.</h2>
+    <h2 style="font-family:'Inter',sans-serif;font-weight:700;font-size:40px;line-height:1.1;letter-spacing:-0.03em;margin:0 0 24px;">Rent the machine, we'll look after it.</h2>
     <p style="font-family:'Inter',sans-serif;font-size:17px;line-height:1.7;color:#A8A59C;margin:0 0 32px;max-width:480px;">Every rental includes installation, ongoing maintenance and dedicated after-sales support.</p>
     <a href="Contact.dc.html" style="display:inline-block;background:#C8102E;color:#FAFBFC;padding:16px 32px;border-radius:999px;font-size:15px;font-weight:600;" style-hover="background:#8f0c20;">Enquire About Rentals</a>
    </div>
@@ -293,11 +298,7 @@
     <div style="margin-bottom:16px;">
      <a href="index.html" style="display:inline-block;"><img src="assets/tv-logo.svg" alt="Top Vending" style="height:34px;object-fit:contain;" /></a>
     </div>
-    <p style="font-family:'Inter',sans-serif;font-size:14px;color:#6B6B68;line-height:1.6;margin:0 0 20px;max-width:280px;">Vending, coffee and water for South African workplaces. Since 1991.</p>
-    <div style="display:flex;">
-     <input type="email" placeholder="Your email" style="border:1px solid #E1E4E8;border-radius:999px 0 0 999px;padding:12px 18px;font-size:14px;font-family:'Inter',sans-serif;background:#FAFBFC;width:180px;outline:none;box-sizing:border-box;" />
-     <button style="background:#C8102E;color:#FAFBFC;border:none;border-radius:0 999px 999px 0;padding:12px 20px;font-size:14px;font-weight:600;font-family:'Inter',sans-serif;cursor:pointer;" style-hover="background:#8f0c20;">Enquire</button>
-    </div>
+    <p style="font-family:'Inter',sans-serif;font-size:14px;color:#6B6B68;line-height:1.6;margin:0;max-width:280px;">Vending, coffee and water for South African workplaces. Since 1991.</p>
    </div>
    <div>
     <div style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#1C1C1A;font-weight:700;margin-bottom:18px;">Products</div>
@@ -715,8 +716,8 @@ class Component extends DCLogic {
    ...tVals,
    whatWeDo: [
     { number: '01', title: 'Supply', body: '', bullets: ['Snack & Can Vending', 'Hot Beverage Solutions', 'Water Solutions', 'Recycling Solutions', 'Payment Solutions'], href: 'Products.dc.html' },
-    { number: '02', title: 'Rental Or Purchase', body: 'Fully maintained rental agreements with consumables supply available on request.', bullets: [], href: 'Rentals.dc.html' },
-    { number: '03', title: 'Service', body: '', bullets: ['Installation', 'In-House Training', 'In-house technical support'], href: 'Contact.dc.html#type=service' },
+    { number: '02', title: 'Rental or Purchase', body: 'Fully maintained rental agreements with consumables supply available on request.', bullets: [], href: 'Rentals.dc.html' },
+    { number: '03', title: 'Service', body: '', bullets: ['Installation', 'In-house training', 'In-house technical support'], href: 'Contact.dc.html#type=service' },
     { number: '04', title: 'Ingredients & Consumables', body: 'Coffee, tea, sugar, cups and cleaning consumables delivered to site.', bullets: [], href: 'Consumables.dc.html' },
    ].map(w => ({ ...w, hasBody: !!w.body })),
    marqueeCustomers: (() => {
