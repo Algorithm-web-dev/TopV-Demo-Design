@@ -98,7 +98,7 @@
    <div style="font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#C8102E;font-weight:600;margin-bottom:18px;">Rental Enquiry</div>
    <h1 style="font-family:'Inter',sans-serif;font-weight:700;font-size:52px;line-height:1.05;letter-spacing:-0.032em;margin:0 0 18px;">Request a rental quote</h1>
    <p style="font-family:'Inter',sans-serif;font-size:17px;line-height:1.7;color:#45443F;margin:0 0 18px;max-width:1200px;">Tell us about your site and the machines you are interested in. We'll come back to you with a recommendation and a rental quote.</p>
-   <p style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.6;color:#6B6B68;margin:0;"><strong style="color:#1C1C1A;font-weight:700;">Please note:</strong> Our rental programme is available to businesses only. We do not offer third-party or private rentals.</p>
+   <p style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.6;color:#6B6B68;margin:0;"><strong style="color:#1C1C1A;font-weight:700;">Please note: Our rental programme is available to businesses only. We do not offer third-party or private rentals.</strong></p>
   </div>
  </section>
 
@@ -208,25 +208,6 @@
   </div>
  </section>
 
- <section data-pt="56" data-pb="56" id="faqs" style="background:#EFF1F3;padding:56px 48px 56px;box-sizing:border-box;">
-  <div style="max-width:1200px;margin:0 auto;">
-   <div style="font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#C8102E;font-weight:600;margin-bottom:18px;">FAQs</div>
-   <h2 style="font-family:'Inter',sans-serif;font-weight:700;font-size:38px;line-height:1.12;letter-spacing:-0.03em;margin:0 0 44px;">Questions we get asked most.</h2>
-   <div style="display:flex;flex-direction:column;gap:12px;">
-    <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="6">
-     <div style="background:#FFFFFF;border-radius:16px;overflow:hidden;">
-      <button data-faq-q="1" onClick="{{ f.onToggle }}" style="width:100%;background:transparent;border:none;text-align:left;padding:24px 28px;font-family:'Inter',sans-serif;font-size:17px;font-weight:700;color:#1C1C1A;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;box-sizing:border-box;">
-       <span>{{ f.q }}</span>
-       <span style="font-family:'Inter',sans-serif;{{ f.iconStyle }}">+</span>
-      </button>
-      <div style="{{ f.answerStyle }}">
-       <p data-faq-a="1" style="font-family:'Inter',sans-serif;font-size:16px;line-height:1.7;color:#45443F;margin:0 28px 26px;white-space:pre-line;">{{ f.a }}</p>
-      </div>
-     </div>
-    </sc-for>
-   </div>
-  </div>
- </section>
 
 
  <footer id="contact" style="background:#FAFBFC;padding:80px 48px 32px;box-sizing:border-box;border-top:1px solid #E1E4E8;">
@@ -311,17 +292,17 @@ const PRODUCTS_COFFEE = [
   tagline: 'Brilliance in every cup',
   description: 'Bean-to-cup plus 2 instants with a wide range of customisable drinks, fresh milk, a 7-inch touchscreen and Prime Milk automatic froth.',
   tags: ['Bean-to-Cup + 2 Instants', '7" Touchscreen', 'Automatic Milk Froth'],
-  specs: [{ label: 'Grinder', value: 'One Grinder, One Per Hopper' }, { label: 'Milk', value: 'Prime Milk – Automatic Froth' }, { label: 'Dimensions (WxDxH)', value: 'Machine: 308 x 570 x 629mm\nFridge: 220 x 470 x 375mm' }] },
+  specs: [{ label: 'Grinder', value: 'One Grinder, One Per Hopper' }, { label: 'Milk', value: 'Prime Milk – Automatic Froth' }, { label: 'Dimensions (WxDxH)', value: 'Machine: 308 x 570 x 629mm\nFridge: 219 x 449 x 369mm' }] },
  { name: 'Azkoyen Vitro X1 MIA', category: 'Hot Beverage Solutions', variant: 'accent',
   tagline: 'Innovative design for quality coffee',
   description: 'A fresh bean brewer with a fresh milk fridge, high capacity boilers, 12 selection touch panel, variable brewing unit and an illuminated dispensing area.',
   tags: ['Fresh Bean Brewer', '12 Selection Touch Panel', 'High Capacity Boilers'],
-  specs: [{ label: 'Milk', value: 'Fresh Milk Fridge' }, { label: 'Access', value: 'Easy-Access Hoppers' }, { label: 'Dimensions (WxDxH)', value: 'Machine: 337 x 505 x 672mm\nFridge: 220 x 470 x 375mm' }] },
+  specs: [{ label: 'Milk', value: 'Fresh Milk Fridge' }, { label: 'Access', value: 'Easy-Access Hoppers' }, { label: 'Dimensions (WxDxH)', value: 'Machine: 337 x 505 x 672mm\nFridge: 229 x 499 x 389mm' }] },
  { name: 'Saeco Magic', category: 'Hot Beverage Solutions', variant: 'default',
   tagline: 'Revolutionary coffee machine',
   description: 'A fresh bean brewer with a touchscreen display, fresh milk, one-touch high-speed milk and high capacity.',
   tags: ['4L Water Tank', 'Touchscreen Display', '8-15g Variable Coffee Chamber'],
-  specs: [{ label: 'Milk', value: 'One-Touch High-Speed Milk' }, { label: 'Lighting', value: 'LED Lighting' }, { label: 'Dimensions (WxDxH)', value: 'Machine: 280 x 481 x 470mm\nFridge: 220 x 470 x 375mm' }] },
+  specs: [{ label: 'Milk', value: 'One-Touch High-Speed Milk' }, { label: 'Lighting', value: 'LED Lighting' }, { label: 'Dimensions (WxDxH)', value: 'Machine: 280 x 481 x 470mm\nFridge: 219 x 449 x 369mm' }] },
  { name: 'NEOQs', category: 'Hot Beverage Solutions', variant: 'accent',
   tagline: 'Your all-in-one premium espresso and fresh leaf tea solution',
   description: 'Cup recognition technology with energy-saving ECO mode, a 21.5" Full HD touchscreen, 7 hoppers (1 tea, 1 bean, 5 instant) and fully customisable beverages and volumes.',
@@ -358,12 +339,12 @@ PRODUCTS.push(...PRODUCTS_COFFEE);
 const PRODUCTS_WATER = [
  { name: 'P2 Firewall Bar Classe', category: 'Water Solutions', variant: 'default',
   tagline: 'Premium solution',
-  description: 'Offers 2 water options, cold and sparkling, with portion control and Firewall UVC Purification, removing up to 99.999% of bacteria, viruses and cysts. Ice cold water via Ice Bath cooling, high performance filtration and BioCote protection. Plumbed in solution.',
+  description: 'Offers 2 water options, cold and sparkling, with dual portion control and Firewall UVC Purification, removing up to 99.999% of bacteria, viruses and cysts. Ice cold water via Ice Bath cooling, high performance filtration and BioCote protection. Plumbed in solution.',
   tags: ['Cold & Sparkling', 'Firewall UVC Purification', 'Portion Control'],
   specs: [{ label: 'Water Options', value: 'Cold & Sparkling' }, { label: 'Purification', value: 'Firewall UVC, 99.999% Bacteria/Virus Removal' }, { label: 'Installation', value: 'Plumbed In' }] },
  { name: 'P1 Bar Series E', category: 'Water Solutions', variant: 'accent',
   tagline: 'Stylish, Efficient & High Flow solution',
-  description: 'Offers 3 water options: cold, ambient and sparkling, with portion control, an adjustable drip tray height for different bottle sizes, and eco-sustainable R290 refrigeration. Plumbed in solution.',
+  description: 'Offers 3 water options: cold, ambient and sparkling, with single portion control, an adjustable drip tray height for different bottle sizes, and eco-sustainable R290 refrigeration. Plumbed in solution.',
   tags: ['Cold, Ambient & Sparkling', 'Adjustable Drip Tray', 'R290 Eco Refrigeration'],
   specs: [{ label: 'Model', value: 'P1 Bar Series E' }, { label: 'Dimensions (WxDxH)', value: '345 x 592 x 555mm' }, { label: 'Water Options', value: 'Cold, Ambient, Sparkling' }, { label: 'Dispensing', value: 'Up to 80L/hr' }, { label: 'Installation', value: 'Countertop' }, { label: 'Dispense Area Height', value: '238 to 372mm (adjustable)' }, { label: 'Filtration', value: 'High performance filter + optional UVC' }],
   details: [
@@ -371,7 +352,7 @@ const PRODUCTS_WATER = [
   ] },
  { name: 'P1 Bar Series B', category: 'Water Solutions', variant: 'default',
   tagline: 'Stylish, Efficient & High Flow solution',
-  description: 'Offers 2 water options, cold and sparkling, with portion control, a back-lit front panel with premium aesthetics, and eco-sustainable R290 refrigeration. Plumbed in solution.',
+  description: 'Offers 2 water options, cold and sparkling, with dual portion control, a back-lit front panel with premium aesthetics, and eco-sustainable R290 refrigeration. Plumbed in solution.',
   tags: ['Cold & Sparkling', 'Back-Lit Front Panel', 'R290 Eco Refrigeration'],
   specs: [{ label: 'Model', value: 'P1 Bar Series B' }, { label: 'Dimensions (WxDxH)', value: '360 x 565 x 502mm' }, { label: 'Water Options', value: 'Cold and Sparkling' }, { label: 'Dispensing', value: 'Up to 80L/hr' }, { label: 'Installation', value: 'Countertop' }, { label: 'Dispense Area Height', value: '328mm' }, { label: 'Filtration', value: 'High performance filter + optional UVC' }],
   details: [
