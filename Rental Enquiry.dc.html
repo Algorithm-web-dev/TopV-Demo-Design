@@ -53,20 +53,19 @@
     <a href="Clients.dc.html" style="color:#1C1C1A;white-space:nowrap;" style-hover="color:#C8102E;">Our Clients</a>
     <a href="Blog.dc.html" style="color:#1C1C1A;white-space:nowrap;" style-hover="color:#C8102E;">Blog</a>
     <div style="position:relative;display:flex;align-items:center;" onMouseEnter="{{ openContactMenu }}" onMouseLeave="{{ closeContactMenu }}">
-     <a href="Contact.dc.html#type=rental" style="color:#1C1C1A;display:flex;align-items:center;gap:6px;white-space:nowrap;" style-hover="color:#C8102E;">Contact
+     <a href="Rental Enquiry.dc.html" style="color:#1C1C1A;display:flex;align-items:center;gap:6px;white-space:nowrap;" style-hover="color:#C8102E;">Contact
       <span style="font-family:'Inter',sans-serif;font-size:9px;line-height:1;opacity:0.6;">▼</span>
      </a>
      <div style="{{ contactMenuStyle }}">
       <div style="background:#FFFFFF;border:1px solid #E1E4E8;border-radius:16px;padding:8px;box-shadow:0 18px 40px rgba(0,0,0,0.12);display:flex;flex-direction:column;gap:2px;">
-       <a href="Contact.dc.html#type=rental" style="display:block;padding:11px 18px;border-radius:10px;font-size:14px;color:#1C1C1A;white-space:nowrap;" style-hover="background:#EFF1F3;color:#C8102E;">General Enquiry</a>
-       <a href="Rental Enquiry.dc.html" style="display:block;padding:11px 18px;border-radius:10px;font-size:14px;color:#1C1C1A;white-space:nowrap;" style-hover="background:#EFF1F3;color:#C8102E;">Rental Enquiry</a>
+       <a href="Rental Enquiry.dc.html" style="display:block;padding:11px 18px;border-radius:10px;font-size:14px;color:#1C1C1A;white-space:nowrap;" style-hover="background:#EFF1F3;color:#C8102E;">Enquiry</a>
        <a href="Contact.dc.html#type=support" style="display:block;padding:11px 18px;border-radius:10px;font-size:14px;color:#1C1C1A;white-space:nowrap;" style-hover="background:#EFF1F3;color:#C8102E;">Technical Support</a>
       </div>
      </div>
     </div>
    </div>
    <button data-tv-search="1" aria-label="Search" style="display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:1px solid #E1E4E8;background:#FFFFFF;cursor:pointer;flex-shrink:0;padding:0;color:#45443F;" style-hover="border-color:#C8102E;color:#C8102E;"><svg width="17" height="17" viewBox="0 0 17 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="7.2" cy="7.2" r="5.1"></circle><line x1="11.2" y1="11.2" x2="15.4" y2="15.4"></line></svg></button>
-   <a data-nav-cta="1" href="Contact.dc.html#type=rental" style="background:#C8102E;color:#FAFBFC;padding:12px 26px;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap;flex-shrink:0;" style-hover="background:#8f0c20;color:#FAFBFC;">Get a Quote</a>
+   <a data-nav-cta="1" href="Rental Enquiry.dc.html" style="background:#C8102E;color:#FAFBFC;padding:12px 26px;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap;flex-shrink:0;" style-hover="background:#8f0c20;color:#FAFBFC;">Get a Quote</a>
    <button data-nav-toggle="1" aria-label="Menu" onClick="{{ toggleMobileMenu }}" style="{{ mobileToggleStyle }}">
     <span style="font-family:'Inter',sans-serif;display:block;width:18px;height:2px;background:#1C1C1A;position:relative;">
      <span style="font-family:'Inter',sans-serif;position:absolute;top:-6px;left:0;width:18px;height:2px;background:#1C1C1A;display:block;"></span>
@@ -85,19 +84,19 @@
 <a href="Clients.dc.html" onClick="{{ closeMobileMenu }}" style="display:block;padding:13px 16px;border-radius:12px;font-size:15px;font-weight:500;color:#1C1C1A;" style-hover="background:#EFF1F3;color:#C8102E;">Our Clients</a>
 <a href="Blog.dc.html" onClick="{{ closeMobileMenu }}" style="display:block;padding:13px 16px;border-radius:12px;font-size:15px;font-weight:500;color:#1C1C1A;" style-hover="background:#EFF1F3;color:#C8102E;">Blog</a>
 <button onClick="{{ toggleMContact }}" style="display:flex;align-items:center;justify-content:space-between;width:100%;background:transparent;border:none;padding:13px 16px;border-radius:12px;font-family:'Inter',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A;cursor:pointer;text-align:left;" style-hover="background:#EFF1F3;color:#C8102E;">Contact<span style="{{ mContactChev }}">▼</span></button>
-<sc-if value="{{ mContactOpen }}" hint-placeholder-val="{{ false }}"><div style="display:flex;flex-direction:column;gap:2px;padding-bottom:4px;"><a href="Contact.dc.html" onClick="{{ closeMobileMenu }}" style="display:block;padding:11px 16px 11px 30px;border-radius:12px;font-size:14px;font-weight:400;color:#45443F;" style-hover="background:#EFF1F3;color:#C8102E;">General Enquiry</a><a href="Rental Enquiry.dc.html" onClick="{{ closeMobileMenu }}" style="display:block;padding:11px 16px 11px 30px;border-radius:12px;font-size:14px;font-weight:400;color:#45443F;" style-hover="background:#EFF1F3;color:#C8102E;">Rental Enquiry</a><a href="Contact.dc.html#type=support" onClick="{{ closeMobileMenu }}" style="display:block;padding:11px 16px 11px 30px;border-radius:12px;font-size:14px;font-weight:400;color:#45443F;" style-hover="background:#EFF1F3;color:#C8102E;">Technical Support</a></div></sc-if>
+<sc-if value="{{ mContactOpen }}" hint-placeholder-val="{{ false }}"><div style="display:flex;flex-direction:column;gap:2px;padding-bottom:4px;"><a href="Rental Enquiry.dc.html" onClick="{{ closeMobileMenu }}" style="display:block;padding:11px 16px 11px 30px;border-radius:12px;font-size:14px;font-weight:400;color:#45443F;" style-hover="background:#EFF1F3;color:#C8102E;">Enquiry</a><a href="Contact.dc.html#type=support" onClick="{{ closeMobileMenu }}" style="display:block;padding:11px 16px 11px 30px;border-radius:12px;font-size:14px;font-weight:400;color:#45443F;" style-hover="background:#EFF1F3;color:#C8102E;">Technical Support</a></div></sc-if>
    <button data-tv-search="1" onClick="{{ closeMobileMenu }}" style="display:block;width:100%;text-align:left;background:transparent;border:none;padding:13px 16px;border-radius:12px;font-family:'Inter',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A;cursor:pointer;">Search</button>
-  <a href="Contact.dc.html#quote" onClick="{{ closeMobileMenu }}" style="display:block;margin-top:8px;text-align:center;background:#C8102E;color:#FAFBFC;padding:14px 20px;border-radius:999px;font-size:14px;font-weight:600;" style-hover="background:#8f0c20;color:#FAFBFC;">Get a Quote</a>
+  <a href="Rental Enquiry.dc.html" onClick="{{ closeMobileMenu }}" style="display:block;margin-top:8px;text-align:center;background:#C8102E;color:#FAFBFC;padding:14px 20px;border-radius:999px;font-size:14px;font-weight:600;" style-hover="background:#8f0c20;color:#FAFBFC;">Get a Quote</a>
  </div>
 
  <section data-pb="56" style="padding:170px 48px 56px;box-sizing:border-box;background:#EFF1F3;">
   <div style="max-width:1200px;margin:0 auto;">
-   <a href="Rentals.dc.html" style="display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;color:#6B6B68;margin-bottom:26px;" style-hover="color:#C8102E;">
-    <span style="font-family:Inter,sans-serif;font-size:15px;">←</span>Back to rentals
+   <a href="index.html" style="display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;color:#6B6B68;margin-bottom:26px;" style-hover="color:#C8102E;">
+    <span style="font-family:Inter,sans-serif;font-size:15px;">←</span>Back to home
    </a>
-   <div style="font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#C8102E;font-weight:600;margin-bottom:18px;">Rental Enquiry</div>
-   <h1 style="font-family:'Inter',sans-serif;font-weight:700;font-size:52px;line-height:1.05;letter-spacing:-0.032em;margin:0 0 18px;">Request a rental quote</h1>
-   <p style="font-family:'Inter',sans-serif;font-size:17px;line-height:1.7;color:#45443F;margin:0 0 18px;max-width:1200px;">Tell us about your site and the machines you are interested in. We'll come back to you with a recommendation and a rental quote.</p>
+   <div style="font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#C8102E;font-weight:600;margin-bottom:18px;">Enquiry</div>
+   <h1 style="font-family:'Inter',sans-serif;font-weight:700;font-size:52px;line-height:1.05;letter-spacing:-0.032em;margin:0 0 18px;">Request a quote</h1>
+   <p style="font-family:'Inter',sans-serif;font-size:17px;line-height:1.7;color:#45443F;margin:0 0 18px;max-width:1200px;">Tell us about your site and the machines you are interested in. We'll come back to you with a recommendation and a quote.</p>
    <p style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.6;color:#6B6B68;margin:0;"><strong style="color:#1C1C1A;font-weight:700;">Please note: Our rental programme is available to businesses only. We do not offer third-party or private rentals.</strong></p>
   </div>
  </section>
@@ -108,6 +107,23 @@
    <div style="background:#FFFFFF;border-radius:20px;padding:40px;box-sizing:border-box;box-shadow:0 20px 50px rgba(28,28,26,0.06);">
     <div style="font-size:24px;font-weight:700;letter-spacing:-0.02em;margin-bottom:8px;">Request a quote</div>
     <p style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.6;color:#6B6B68;margin:0 0 30px;">We reply to most enquiries within one working day.</p>
+    <div style="{{ quoteListStyle }}">
+     <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#C8102E;font-weight:700;margin-bottom:14px;">Items requested</div>
+     <div style="display:flex;flex-direction:column;">
+      <sc-for list="{{ quoteItems }}" as="q" hint-placeholder-count="2">
+       <div style="display:flex;justify-content:space-between;gap:16px;align-items:flex-start;padding:13px 0;border-top:1px solid #E1E4E8;">
+        <div>
+         <div style="font-size:15px;font-weight:700;">{{ q.name }}</div>
+         <div style="font-size:12.5px;color:#6B6E75;margin-top:3px;">{{ q.meta }}</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;flex-shrink:0;">
+         <div style="font-size:14px;font-weight:700;">{{ q.qtyLabel }}</div>
+         <button onClick="{{ q.onRemove }}" style="background:transparent;border:none;color:#6B6E75;font-family:'Inter',sans-serif;font-size:13px;cursor:pointer;" style-hover="color:#C8102E;">Remove</button>
+        </div>
+       </div>
+      </sc-for>
+     </div>
+    </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;">
     <div style="display:flex;flex-direction:column;gap:8px;">
      <label for="first" style="font-size:13px;font-weight:600;letter-spacing:0.5px;text-transform:uppercase;color:#6B6B68;">First name</label>
@@ -233,7 +249,7 @@
      <a href="About.dc.html" style="color:#6B6B68;">About</a>
      <a href="#rentals" style="color:#6B6B68;">Rentals</a>
      <a href="Clients.dc.html" style="color:#6B6B68;">Our Clients</a>
-     <a href="Contact.dc.html#type=rental" style="color:#6B6B68;">Contact</a>
+     <a href="Rental Enquiry.dc.html" style="color:#6B6B68;">Contact</a>
     </div>
    </div>
    <div>
@@ -402,6 +418,10 @@ const FILTER_LABELS = ['All', 'Vending Machines', 'Hot Beverage Solutions', 'Wat
 class Component extends DCLogic {
 
  componentDidMount() {
+  const readCart = () => this.setState({ quoteItems: (window.QuoteCart && window.QuoteCart.items()) || [] });
+  readCart();
+  window.addEventListener('quotecart:change', readCart);
+  setTimeout(readCart, 300);
   const hs = window.location.hash;
   if (hs === '#quote' || hs === '#machines') setTimeout(() => { const el = document.getElementById(hs.slice(1)); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 100, behavior: 'smooth' }); }, 400);
   if (this.__anim) return;
@@ -468,7 +488,7 @@ class Component extends DCLogic {
   else window.addEventListener('load', ready);
  }
 
- state = { openFaq: -1, mobileMenu: false, business: 'Yes', users: '51-150', chosen: ['Vending machines'], rentalSent: false, activeFilter: 'All', selectedProduct: null, visibleCount: 9, productsMenu: false, contactMenu: false };
+ state = { quoteItems: [], openFaq: -1, mobileMenu: false, business: 'Yes', users: '51-150', chosen: ['Vending machines'], rentalSent: false, activeFilter: 'All', selectedProduct: null, visibleCount: 9, productsMenu: false, contactMenu: false };
 
  renderVals() {
   const cols = this.props.productGridColumns === '3' ? 3 : 2;
@@ -544,7 +564,17 @@ class Component extends DCLogic {
   ];
   const openFaq = this.state.openFaq;
   const mobileOpen = !!this.state.mobileMenu;
+  const qItems = this.state.quoteItems || [];
   return {
+   quoteItems: qItems.map(i => ({
+    name: i.name,
+    meta: [i.category, i.unit].filter(Boolean).join(' · '),
+    qtyLabel: '× ' + i.qty,
+    onRemove: () => { if (window.QuoteCart) window.QuoteCart.remove(i.name); },
+   })),
+   quoteListStyle: qItems.length
+    ? 'background:#EFF1F3;border-radius:16px;padding:22px 24px;box-sizing:border-box;margin-bottom:28px;'
+    : 'display:none;',
    faqs: FAQS.slice(0, 5).map((f, i) => ({
     ...f,
     onToggle: () => this.setState({ openFaq: openFaq === i ? -1 : i }),
@@ -578,7 +608,7 @@ class Component extends DCLogic {
     { label: 'Recycling Solutions', href: 'Recycling.dc.html' },
     { label: 'Clients', href: 'Clients.dc.html' },
     { label: 'Blog', href: 'Blog.dc.html' },
-    { label: 'Contact', href: 'Contact.dc.html' },
+    { label: 'Contact', href: 'Rental Enquiry.dc.html' },
     { label: 'Rentals', href: 'Rentals.dc.html' },
     { label: 'Consumables', href: 'Consumables.dc.html' },
    ],
