@@ -13,9 +13,9 @@
     { name: 'About', sub: 'Who we are and how we work', href: 'About.dc.html' },
     { name: 'Our Clients', sub: 'Companies we supply nationwide', href: 'Clients.dc.html' },
     { name: 'Blog', sub: 'Insights and articles', href: 'Blog.dc.html' },
-    { name: 'Contact', sub: 'Enquiries, quotes and service calls', href: 'Contact.dc.html' },
-    { name: 'Technical Support', sub: 'Log a service call', href: 'Contact.dc.html#type=service' },
-    { name: 'Get a Free Quote', sub: 'Build a quote list and send it', href: 'Contact.dc.html#quote' },
+    { name: 'Enquiry', sub: 'Quotes, rentals and general enquiries', href: 'Rental Enquiry.dc.html' },
+    { name: 'Technical Support', sub: 'Log a service call', href: 'Contact.dc.html#type=support' },
+    { name: 'Get a Free Quote', sub: 'Send your quote list', href: 'Rental Enquiry.dc.html' },
   ];
 
   var MACHINES = [

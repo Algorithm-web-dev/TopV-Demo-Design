@@ -73,7 +73,7 @@
 
     var foot = el('div', 'padding:18px 24px 22px;border-top:1px solid #E1E4E8;display:flex;flex-direction:column;gap:10px;');
     var proceed = el('a', 'display:block;text-align:center;background:' + RED + ';color:#FAFBFC;padding:14px 22px;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;', 'Proceed with quote');
-    proceed.href = 'Contact.dc.html#quote';
+    proceed.href = 'Rental Enquiry.dc.html';
     var clear = el('button', 'background:transparent;border:none;color:#6B6E75;font-size:13px;font-family:inherit;cursor:pointer;', 'Clear list');
     clear.addEventListener('click', function () { api.clear(); });
     foot.appendChild(proceed);
